@@ -1,0 +1,42 @@
+[
+  {
+    "id": "DT-001",
+    "type": "空输入处理",
+    "contract": "空列表应引发 ValueError。",
+    "correct": "raise ValueError(\"至少需要一个数值\")",
+    "mutated": "return 0.0",
+    "verification": "mean([]) 应引发 ValueError"
+  },
+  {
+    "id": "DT-002",
+    "type": "数值精度",
+    "contract": "均值保留小数。",
+    "correct": "return sum(values) / len(values)",
+    "mutated": "return sum(values) // len(values)",
+    "verification": "mean([1, 2]) 应返回 1.5"
+  },
+  {
+    "id": "DT-003",
+    "type": "空白字符处理",
+    "contract": "制表符与换行均为分隔符。",
+    "correct": "text.split()",
+    "mutated": "[word for word in text.split(\" \") if word]",
+    "verification": "normalize_spaces('a\\tb') 应返回 'a b'"
+  },
+  {
+    "id": "DT-004",
+    "type": "边界返回值",
+    "contract": "空字符串应返回空字符串。",
+    "correct": "if not isinstance(text, str):",
+    "mutated": "if text == \"\":\n        return \" \"\n    if not isinstance(text, str):",
+    "verification": "normalize_spaces('') 应返回 ''"
+  },
+  {
+    "id": "DT-005",
+    "type": "顺序丢失",
+    "contract": "按首次出现顺序去重。",
+    "correct": "return list(dict.fromkeys(values))",
+    "mutated": "return sorted(dict.fromkeys(values))",
+    "verification": "unique_in_order([2, 1, 2]) 应返回 [2, 1]"
+  }
+]

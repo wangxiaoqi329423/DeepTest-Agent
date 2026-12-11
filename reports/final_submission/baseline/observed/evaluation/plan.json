@@ -1,0 +1,1400 @@
+{
+  "reference/example.py": {
+    "cases": [
+      {
+        "function": "mean",
+        "goal": "空列表",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "ValueError"
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            -3
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": -3
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度2、非整均值",
+        "category": "boundary",
+        "args": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 3.5
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "正负混合",
+        "category": "boundary",
+        "args": [
+          [
+            -4,
+            0,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 0
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "非法元素",
+        "category": "boundary",
+        "args": [
+          [
+            1,
+            "x"
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          ""
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度1普通字符",
+        "category": "boundary",
+        "args": [
+          "甲"
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "纯空白",
+        "category": "boundary",
+        "args": [
+          "  "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "不同空白连续",
+        "category": "boundary",
+        "args": [
+          " 甲\t\n乙 "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲 乙"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "非字符串",
+        "category": "boundary",
+        "args": [
+          42
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": []
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度2且相同",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "混合重复且非升序",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            2,
+            4,
+            1
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "含不可哈希元素",
+        "category": "boundary",
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      }
+    ]
+  },
+  "DT_001/example.py": {
+    "cases": [
+      {
+        "function": "mean",
+        "goal": "空列表",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "ValueError"
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            -3
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": -3
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度2、非整均值",
+        "category": "boundary",
+        "args": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 3.5
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "正负混合",
+        "category": "boundary",
+        "args": [
+          [
+            -4,
+            0,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 0
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "非法元素",
+        "category": "boundary",
+        "args": [
+          [
+            1,
+            "x"
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          ""
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度1普通字符",
+        "category": "boundary",
+        "args": [
+          "甲"
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "纯空白",
+        "category": "boundary",
+        "args": [
+          "  "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "不同空白连续",
+        "category": "boundary",
+        "args": [
+          " 甲\t\n乙 "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲 乙"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "非字符串",
+        "category": "boundary",
+        "args": [
+          42
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": []
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度2且相同",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "混合重复且非升序",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            2,
+            4,
+            1
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "含不可哈希元素",
+        "category": "boundary",
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      }
+    ]
+  },
+  "DT_002/example.py": {
+    "cases": [
+      {
+        "function": "mean",
+        "goal": "空列表",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "ValueError"
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            -3
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": -3
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度2、非整均值",
+        "category": "boundary",
+        "args": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 3.5
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "正负混合",
+        "category": "boundary",
+        "args": [
+          [
+            -4,
+            0,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 0
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "非法元素",
+        "category": "boundary",
+        "args": [
+          [
+            1,
+            "x"
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          ""
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度1普通字符",
+        "category": "boundary",
+        "args": [
+          "甲"
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "纯空白",
+        "category": "boundary",
+        "args": [
+          "  "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "不同空白连续",
+        "category": "boundary",
+        "args": [
+          " 甲\t\n乙 "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲 乙"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "非字符串",
+        "category": "boundary",
+        "args": [
+          42
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": []
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度2且相同",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "混合重复且非升序",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            2,
+            4,
+            1
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "含不可哈希元素",
+        "category": "boundary",
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      }
+    ]
+  },
+  "DT_003/example.py": {
+    "cases": [
+      {
+        "function": "mean",
+        "goal": "空列表",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "ValueError"
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            -3
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": -3
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度2、非整均值",
+        "category": "boundary",
+        "args": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 3.5
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "正负混合",
+        "category": "boundary",
+        "args": [
+          [
+            -4,
+            0,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 0
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "非法元素",
+        "category": "boundary",
+        "args": [
+          [
+            1,
+            "x"
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          ""
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度1普通字符",
+        "category": "boundary",
+        "args": [
+          "甲"
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "纯空白",
+        "category": "boundary",
+        "args": [
+          "  "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "不同空白连续",
+        "category": "boundary",
+        "args": [
+          " 甲\t\n乙 "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲 乙"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "非字符串",
+        "category": "boundary",
+        "args": [
+          42
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": []
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度2且相同",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "混合重复且非升序",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            2,
+            4,
+            1
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "含不可哈希元素",
+        "category": "boundary",
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      }
+    ]
+  },
+  "DT_004/example.py": {
+    "cases": [
+      {
+        "function": "mean",
+        "goal": "空列表",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "ValueError"
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            -3
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": -3
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度2、非整均值",
+        "category": "boundary",
+        "args": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 3.5
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "正负混合",
+        "category": "boundary",
+        "args": [
+          [
+            -4,
+            0,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 0
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "非法元素",
+        "category": "boundary",
+        "args": [
+          [
+            1,
+            "x"
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          ""
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度1普通字符",
+        "category": "boundary",
+        "args": [
+          "甲"
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "纯空白",
+        "category": "boundary",
+        "args": [
+          "  "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "不同空白连续",
+        "category": "boundary",
+        "args": [
+          " 甲\t\n乙 "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲 乙"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "非字符串",
+        "category": "boundary",
+        "args": [
+          42
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": []
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度2且相同",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "混合重复且非升序",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            2,
+            4,
+            1
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "含不可哈希元素",
+        "category": "boundary",
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      }
+    ]
+  },
+  "DT_005/example.py": {
+    "cases": [
+      {
+        "function": "mean",
+        "goal": "空列表",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "ValueError"
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            -3
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": -3
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "长度2、非整均值",
+        "category": "boundary",
+        "args": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 3.5
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "正负混合",
+        "category": "boundary",
+        "args": [
+          [
+            -4,
+            0,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 0
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "非法元素",
+        "category": "boundary",
+        "args": [
+          [
+            1,
+            "x"
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          ""
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "长度1普通字符",
+        "category": "boundary",
+        "args": [
+          "甲"
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "纯空白",
+        "category": "boundary",
+        "args": [
+          "  "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": ""
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "不同空白连续",
+        "category": "boundary",
+        "args": [
+          " 甲\t\n乙 "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "甲 乙"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "非字符串",
+        "category": "boundary",
+        "args": [
+          42
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度0",
+        "category": "boundary",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": []
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度1",
+        "category": "boundary",
+        "args": [
+          [
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "长度2且相同",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            4
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "混合重复且非升序",
+        "category": "boundary",
+        "args": [
+          [
+            4,
+            2,
+            4,
+            1
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "含不可哈希元素",
+        "category": "boundary",
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "raises",
+          "value": "TypeError"
+        }
+      }
+    ]
+  }
+}

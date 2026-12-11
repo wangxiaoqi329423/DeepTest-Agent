@@ -1,0 +1,368 @@
+{
+  "baseline_commit": "1bd1bd3",
+  "known_defects": [
+    "DT-001",
+    "DT-002",
+    "DT-003",
+    "DT-004",
+    "DT-005"
+  ],
+  "groups": {
+    "A": {
+      "cases": null,
+      "valid": null,
+      "wrong": null,
+      "witness_tests": null,
+      "detected": null,
+      "missed": null,
+      "detection_rate": null,
+      "miss_rate": null,
+      "duplicates": null,
+      "duplicate_rate": null,
+      "executed": null,
+      "pytest_seconds": null,
+      "scoring_seconds": null,
+      "elapsed_seconds": null,
+      "api_calls": null,
+      "seconds_per_defect": null,
+      "calls_per_defect": null,
+      "money_per_defect": null,
+      "human_minutes": null,
+      "source": "用户确认无已记录人工实验"
+    },
+    "B": {
+      "source": "auto-20261208T095002Z-695c7235",
+      "cases": 19,
+      "valid": 12,
+      "wrong": 7,
+      "witness_tests": 0,
+      "detected": 0,
+      "missed": 5,
+      "detection_rate": 0.0,
+      "miss_rate": 1.0,
+      "duplicates": 0,
+      "duplicate_rate": 0.0,
+      "executed": 19,
+      "pytest_seconds": 0.5374735,
+      "scoring_seconds": 2.9960760000000004,
+      "elapsed_seconds": 196.599,
+      "api_calls": 3,
+      "seconds_per_defect": null,
+      "calls_per_defect": null,
+      "money_per_defect": null,
+      "human_minutes": null,
+      "rounds": [
+        {
+          "round": 1,
+          "new": 19,
+          "duplicates": 0,
+          "total": 19,
+          "passed": 19,
+          "failed": 0,
+          "found": [],
+          "pytest_seconds": 0.5374734999999999
+        }
+      ],
+      "evidence": {
+        "DT-001": [],
+        "DT-002": [],
+        "DT-003": [],
+        "DT-004": [],
+        "DT-005": []
+      },
+      "reference_failures": [
+        "test_m0_001_mean",
+        "test_m0_002_mean",
+        "test_m0_005_mean",
+        "test_m0_008_normalize_spaces",
+        "test_m0_012_normalize_spaces",
+        "test_m0_013_unique_in_order",
+        "test_m0_018_unique_in_order"
+      ],
+      "combined_false_alarms": [],
+      "stop_reason": "max_iterations"
+    },
+    "C": {
+      "source": "auto-20261208T093653Z-a06c5073",
+      "cases": 28,
+      "valid": 18,
+      "wrong": 10,
+      "witness_tests": 5,
+      "detected": 3,
+      "missed": 2,
+      "detection_rate": 0.6,
+      "miss_rate": 0.4,
+      "duplicates": 0,
+      "duplicate_rate": 0.0,
+      "executed": 75,
+      "pytest_seconds": 4.9938352,
+      "scoring_seconds": 6.6432978,
+      "elapsed_seconds": 452.069,
+      "api_calls": 5,
+      "seconds_per_defect": 150.68966666666668,
+      "calls_per_defect": 1.6666666666666667,
+      "money_per_defect": null,
+      "human_minutes": null,
+      "rounds": [
+        {
+          "round": 1,
+          "new": 22,
+          "duplicates": 0,
+          "total": 22,
+          "passed": 22,
+          "failed": 0,
+          "found": [],
+          "pytest_seconds": 0.551479
+        },
+        {
+          "round": 2,
+          "new": 3,
+          "duplicates": 0,
+          "total": 25,
+          "passed": 22,
+          "failed": 3,
+          "found": [
+            "DT-002",
+            "DT-003",
+            "DT-005"
+          ],
+          "pytest_seconds": 3.1822570000000003
+        },
+        {
+          "round": 3,
+          "new": 3,
+          "duplicates": 0,
+          "total": 28,
+          "passed": 23,
+          "failed": 5,
+          "found": [
+            "DT-002",
+            "DT-003",
+            "DT-005"
+          ],
+          "pytest_seconds": 1.2600992000000002
+        }
+      ],
+      "evidence": {
+        "DT-001": [],
+        "DT-002": [
+          "test_m0_023_mean"
+        ],
+        "DT-003": [
+          "test_m0_024_normalize_spaces",
+          "test_m0_026_normalize_spaces"
+        ],
+        "DT-004": [],
+        "DT-005": [
+          "test_m0_025_unique_in_order",
+          "test_m0_027_unique_in_order"
+        ]
+      },
+      "reference_failures": [
+        "test_m0_003_mean",
+        "test_m0_007_mean",
+        "test_m0_010_normalize_spaces",
+        "test_m0_012_normalize_spaces",
+        "test_m0_015_unique_in_order",
+        "test_m0_016_unique_in_order",
+        "test_m0_019_unique_in_order",
+        "test_m0_021_unique_in_order",
+        "test_m0_022_unique_in_order",
+        "test_m0_028_mean"
+      ],
+      "combined_false_alarms": [],
+      "stop_reason": "max_iterations"
+    }
+  },
+  "history": {
+    "20261208T090058Z-0b6ab0710a": {
+      "status": "error",
+      "stage": "analysis",
+      "stop_reason": null,
+      "model": "deepseek-v4-pro",
+      "planned": null,
+      "passed": null,
+      "failed": null,
+      "elapsed_seconds": 2.08,
+      "pytest_seconds": null,
+      "api_calls": null,
+      "replay_of": null
+    },
+    "20261208T090120Z-df0a09e781": {
+      "status": "passed",
+      "stage": "finished",
+      "stop_reason": null,
+      "model": "deepseek-v4-pro",
+      "planned": 15,
+      "passed": 15,
+      "failed": 0,
+      "elapsed_seconds": 140.422,
+      "pytest_seconds": 0.506146,
+      "api_calls": null,
+      "replay_of": null
+    },
+    "20261208T090414Z-a637b60819": {
+      "status": "passed",
+      "stage": "finished",
+      "stop_reason": null,
+      "model": null,
+      "planned": 15,
+      "passed": 15,
+      "failed": 0,
+      "elapsed_seconds": 29.597,
+      "pytest_seconds": 0.5500493,
+      "api_calls": null,
+      "replay_of": "20261208T090120Z-df0a09e781"
+    },
+    "20261208T090650Z-a301a38a47": {
+      "status": "failed",
+      "stage": "finished",
+      "stop_reason": null,
+      "model": "deepseek-v4-pro",
+      "planned": 16,
+      "passed": 15,
+      "failed": 1,
+      "elapsed_seconds": 136.749,
+      "pytest_seconds": 0.995136,
+      "api_calls": null,
+      "replay_of": null
+    },
+    "20261208T090909Z-54b279af79": {
+      "status": "passed",
+      "stage": "finished",
+      "stop_reason": null,
+      "model": null,
+      "planned": 15,
+      "passed": 15,
+      "failed": 0,
+      "elapsed_seconds": 25.525,
+      "pytest_seconds": 0.5184812000000001,
+      "api_calls": null,
+      "replay_of": "20261208T090120Z-df0a09e781"
+    },
+    "20261208T090944Z-3de71a6767": {
+      "status": "passed",
+      "stage": "finished",
+      "stop_reason": null,
+      "model": null,
+      "planned": 15,
+      "passed": 15,
+      "failed": 0,
+      "elapsed_seconds": 26.081,
+      "pytest_seconds": 0.4983010000000001,
+      "api_calls": null,
+      "replay_of": "20261208T090120Z-df0a09e781"
+    },
+    "20261208T093937Z-47830b647d": {
+      "status": "passed",
+      "stage": "finished",
+      "stop_reason": null,
+      "model": null,
+      "planned": 22,
+      "passed": 22,
+      "failed": 0,
+      "elapsed_seconds": 27.328,
+      "pytest_seconds": 0.5798979,
+      "api_calls": null,
+      "replay_of": "round-001"
+    },
+    "20261208T094312Z-630fc0a3f8": {
+      "status": "failed",
+      "stage": "finished",
+      "stop_reason": null,
+      "model": null,
+      "planned": 28,
+      "passed": 23,
+      "failed": 5,
+      "elapsed_seconds": 28.733,
+      "pytest_seconds": 1.3320181,
+      "api_calls": null,
+      "replay_of": "round-003"
+    },
+    "20261208T094418Z-effe69ff4c": {
+      "status": "failed",
+      "stage": "finished",
+      "stop_reason": null,
+      "model": null,
+      "planned": 168,
+      "passed": 113,
+      "failed": 55,
+      "elapsed_seconds": 32.94,
+      "pytest_seconds": 5.0547793,
+      "api_calls": null,
+      "replay_of": "evaluation"
+    },
+    "auto-20261208T093224Z-3df479f4": {
+      "status": "error",
+      "stage": null,
+      "stop_reason": "deduplicate_error",
+      "model": "deepseek-v4-pro",
+      "planned": null,
+      "passed": null,
+      "failed": null,
+      "elapsed_seconds": 223.534,
+      "pytest_seconds": null,
+      "api_calls": 3,
+      "replay_of": null
+    },
+    "auto-20261208T093653Z-a06c5073": {
+      "status": "completed",
+      "stage": null,
+      "stop_reason": "max_iterations",
+      "model": "deepseek-v4-pro",
+      "planned": null,
+      "passed": null,
+      "failed": null,
+      "elapsed_seconds": 452.069,
+      "pytest_seconds": null,
+      "api_calls": 5,
+      "replay_of": null
+    },
+    "auto-20261208T095002Z-695c7235": {
+      "status": "completed",
+      "stage": null,
+      "stop_reason": "max_iterations",
+      "model": "deepseek-v4-pro",
+      "planned": null,
+      "passed": null,
+      "failed": null,
+      "elapsed_seconds": 196.599,
+      "pytest_seconds": null,
+      "api_calls": 3,
+      "replay_of": null
+    }
+  },
+  "replays": {
+    "20261208T090414Z-a637b60819": "20261208T090120Z-df0a09e781",
+    "20261208T090909Z-54b279af79": "20261208T090120Z-df0a09e781",
+    "20261208T090944Z-3de71a6767": "20261208T090120Z-df0a09e781",
+    "20261208T093937Z-47830b647d": "auto-20261208T093653Z-a06c5073/round-001",
+    "20261208T094312Z-630fc0a3f8": "auto-20261208T093653Z-a06c5073/round-003",
+    "20261208T094418Z-effe69ff4c": "auto-20261208T093653Z-a06c5073/evaluation"
+  },
+  "equal_prefix": {
+    "case_budget": 19,
+    "detected_ids": {
+      "B": [],
+      "C": []
+    }
+  },
+  "verified_suites": [
+    "20261208T090120Z-df0a09e781",
+    "20261208T090414Z-a637b60819",
+    "20261208T090650Z-a301a38a47",
+    "20261208T090909Z-54b279af79",
+    "20261208T090944Z-3de71a6767",
+    "20261208T093937Z-47830b647d",
+    "20261208T094312Z-630fc0a3f8",
+    "20261208T094418Z-effe69ff4c",
+    "auto-20261208T093224Z-3df479f4/round-001",
+    "auto-20261208T093653Z-a06c5073/evaluation",
+    "auto-20261208T093653Z-a06c5073/round-001",
+    "auto-20261208T093653Z-a06c5073/round-002",
+    "auto-20261208T093653Z-a06c5073/round-003",
+    "auto-20261208T095002Z-695c7235/evaluation",
+    "auto-20261208T095002Z-695c7235/round-001"
+  ],
+  "evidence_files": 236
+}

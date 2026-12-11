@@ -1,0 +1,7 @@
+基线 Git：1bd1bd3；本阶段未改动 Agent 代码、演示源码或既有测试。
+命令：.\.venv\Scripts\python -X utf8 -m pytest -q
+退出码：0
+终端结果：24 passed in 84.73s (0:01:24)
+执行环境：Windows；本次检查的已安装包为 pytest 9.2.0、openai 2.54.0、wasi-python 0.1.7、wasmtime 51.0.0。
+制图及排版核验：matplotlib 3.11.2、Markdown 3.11.4。本次仅向虚拟环境添加评估工具，requirements.txt 未改动。
+正文页数核验：取 paper.md 标题至第七节（含表格、图 1 和图 2），按 A4、22 mm 页边距、微软雅黑 11 pt、1.55 倍行高打印。pdfinfo 实测 4 页；封面和参考文献未计入。其他排版模板需重新分页。

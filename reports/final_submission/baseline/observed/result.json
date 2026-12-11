@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "exit_code": 1,
+  "total": 15,
+  "collected": 15,
+  "passed": 10,
+  "failed": 5,
+  "error": 0,
+  "skipped": 0,
+  "failed_tests": [
+    "generated/test_generated.py::test_m0_001_mean",
+    "generated/test_generated.py::test_m0_003_mean",
+    "generated/test_generated.py::test_m0_006_normalize_spaces",
+    "generated/test_generated.py::test_m0_009_normalize_spaces",
+    "generated/test_generated.py::test_m0_014_unique_in_order"
+  ],
+  "outcomes": {
+    "generated/test_generated.py::test_m0_001_mean": "failed",
+    "generated/test_generated.py::test_m0_002_mean": "passed",
+    "generated/test_generated.py::test_m0_003_mean": "failed",
+    "generated/test_generated.py::test_m0_004_mean": "passed",
+    "generated/test_generated.py::test_m0_005_mean": "passed",
+    "generated/test_generated.py::test_m0_006_normalize_spaces": "failed",
+    "generated/test_generated.py::test_m0_007_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_008_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_009_normalize_spaces": "failed",
+    "generated/test_generated.py::test_m0_010_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_011_unique_in_order": "passed",
+    "generated/test_generated.py::test_m0_012_unique_in_order": "passed",
+    "generated/test_generated.py::test_m0_013_unique_in_order": "passed",
+    "generated/test_generated.py::test_m0_014_unique_in_order": "failed",
+    "generated/test_generated.py::test_m0_015_unique_in_order": "passed"
+  },
+  "details": [
+    {
+      "test": "generated/test_generated.py::test_m0_001_mean",
+      "phase": "call",
+      "message": "def test_m0_001_mean():\n>       with pytest.raises(ValueError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE ValueError\n\ngenerated/test_generated.py:10: Failed"
+    },
+    {
+      "test": "generated/test_generated.py::test_m0_003_mean",
+      "phase": "call",
+      "message": "def test_m0_003_mean():\n>       assert getattr(subject_0, 'mean')(*[[2, 5]], **{}) == 3.5\nE       AssertionError: assert 3 == 3.5\nE        +  where 3 = <function mean at 0x306a098>(*[[2, 5]], **{})\nE        +    where <function mean at 0x306a098> = getattr(subject_0, 'mean')\n\ngenerated/test_generated.py:19: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m0_006_normalize_spaces",
+      "phase": "call",
+      "message": "def test_m0_006_normalize_spaces():\n>       assert getattr(subject_0, 'normalize_spaces')(*[''], **{}) == ''\nE       AssertionError: assert ' ' == ''\nE         \nE         Strings contain only whitespace, escaping them using repr()\nE         - ''\nE         + ' '\nE         ?  +\n\ngenerated/test_generated.py:32: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m0_009_normalize_spaces",
+      "phase": "call",
+      "message": "def test_m0_009_normalize_spaces():\n>       assert getattr(subject_0, 'normalize_spaces')(*[' 甲\\t\\n乙 '], **{}) == '甲 乙'\nE       AssertionError: assert '甲\\t\\n乙' == '甲 乙'\nE         \nE         - 甲 乙\nE         + 甲\t\nE         + 乙\n\ngenerated/test_generated.py:44: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m0_014_unique_in_order",
+      "phase": "call",
+      "message": "def test_m0_014_unique_in_order():\n>       assert getattr(subject_0, 'unique_in_order')(*[[4, 2, 4, 1]], **{}) == [4, 2, 1]\nE       assert [1, 2, 4] == [4, 2, 1]\nE         \nE         At index 0 diff: 1 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:65: AssertionError"
+    }
+  ],
+  "pytest_seconds": 1.2973152
+}

@@ -1,0 +1,4 @@
+﻿group,cases,valid,wrong,witness_tests,detected,missed,detection_rate,miss_rate,duplicates,duplicate_rate,executed,pytest_seconds,scoring_seconds,elapsed_seconds,api_calls,seconds_per_defect,calls_per_defect,money_per_defect,human_minutes,source
+A,,,,,,,,,,,,,,,,,,,,用户确认无已记录人工实验
+B,19,12,7,0,0,5,0.0,1.0,0,0.0,19,0.5374735,2.9960760000000004,196.599,3,,,,,auto-20261208T095002Z-695c7235
+C,28,18,10,5,3,2,0.6,0.4,0,0.0,75,4.9938352,6.6432978,452.069,5,150.68966666666668,1.6666666666666667,,,auto-20261208T093653Z-a06c5073

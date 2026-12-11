@@ -1,0 +1,45 @@
+{
+  "design_sha256": "4be637b06d9aa94c17e63b9669a35d033b0d4d49695b7a569bcc029808b134ba",
+  "total": 5,
+  "detected": 5,
+  "undetected": 0,
+  "rate": 1.0,
+  "evidence": {
+    "DT-001": [
+      {
+        "test": "test_m0_001_mean",
+        "round": 1,
+        "mutant_test": "test_m1_001_mean"
+      }
+    ],
+    "DT-002": [
+      {
+        "test": "test_m0_003_mean",
+        "round": 1,
+        "mutant_test": "test_m2_003_mean"
+      }
+    ],
+    "DT-003": [
+      {
+        "test": "test_m0_009_normalize_spaces",
+        "round": 1,
+        "mutant_test": "test_m3_009_normalize_spaces"
+      }
+    ],
+    "DT-004": [
+      {
+        "test": "test_m0_006_normalize_spaces",
+        "round": 1,
+        "mutant_test": "test_m4_006_normalize_spaces"
+      }
+    ],
+    "DT-005": [
+      {
+        "test": "test_m0_014_unique_in_order",
+        "round": 1,
+        "mutant_test": "test_m5_014_unique_in_order"
+      }
+    ]
+  },
+  "reference_failures": []
+}
