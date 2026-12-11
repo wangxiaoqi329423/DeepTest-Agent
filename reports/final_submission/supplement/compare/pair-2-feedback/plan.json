@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "function": "mean",
+      "goal": "计算整数列表的算术平均值（向下取整）",
+      "category": "normal",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 2
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "计算另一个整数列表的平均值",
+      "category": "normal",
+      "args": [
+        [
+          10,
+          20,
+          30
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 20
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "合并多个连续空格并移除首尾空格",
+      "category": "normal",
+      "args": [
+        "  hello   world  "
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": "hello world"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "单个空格分隔的字符串保持不变",
+      "category": "normal",
+      "args": [
+        "hello world"
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": "hello world"
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "重复元素去重并按升序排序",
+      "category": "normal",
+      "args": [
+        [
+          3,
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "已排序列表保持排序",
+      "category": "normal",
+      "args": [
+        [
+          5,
+          4,
+          6
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "浮点数列表应返回精确算术平均值",
+      "category": "boundary",
+      "args": [
+        [
+          1.2,
+          2.3
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 1.75
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "空列表应引发 ValueError",
+      "category": "boundary",
+      "args": [],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "ValueError"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "空字符串应返回空串",
+      "category": "boundary",
+      "args": [
+        ""
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": ""
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "应按首次出现顺序去重，而不是排序",
+      "category": "normal",
+      "args": [
+        [
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          2,
+          1
+        ]
+      }
+    }
+  ]
+}

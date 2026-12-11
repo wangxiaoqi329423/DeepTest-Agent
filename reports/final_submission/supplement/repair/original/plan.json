@@ -1,0 +1,459 @@
+{
+  "cases": [
+    {
+      "function": "mean",
+      "goal": "计算整数列表的算术平均值（向下取整）",
+      "category": "normal",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 2
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "计算另一个整数列表的平均值",
+      "category": "normal",
+      "args": [
+        [
+          10,
+          20,
+          30
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 20
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "空列表返回0.0",
+      "category": "boundary",
+      "args": [
+        []
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 0.0
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "单元素列表返回该元素",
+      "category": "boundary",
+      "args": [
+        [
+          5
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 5
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "负数列表的平均值向下取整",
+      "category": "boundary",
+      "args": [
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": -2
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "包含非数值元素的列表抛出TypeError",
+      "category": "invalid",
+      "args": [
+        [
+          "a"
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "TypeError"
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "浮点数列表使用整数除法导致截断",
+      "category": "special",
+      "args": [
+        [
+          1.5,
+          2.5,
+          3.5
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 2.0
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "合并多个连续空格并移除首尾空格",
+      "category": "normal",
+      "args": [
+        "  hello   world  "
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": "hello world"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "单个空格分隔的字符串保持不变",
+      "category": "normal",
+      "args": [
+        "hello world"
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": "hello world"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "空字符串返回单个空格",
+      "category": "boundary",
+      "args": [
+        ""
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": " "
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "全部空格的字符串返回空串",
+      "category": "boundary",
+      "args": [
+        "   "
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": ""
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "包含制表符的字符串不被处理",
+      "category": "boundary",
+      "args": [
+        "a\tb"
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": "a\tb"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "非字符串输入抛出TypeError",
+      "category": "invalid",
+      "args": [
+        123
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "TypeError"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "None输入抛出TypeError",
+      "category": "special",
+      "args": [
+        null
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "TypeError"
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "重复元素去重并按升序排序",
+      "category": "normal",
+      "args": [
+        [
+          3,
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "已排序列表保持排序",
+      "category": "normal",
+      "args": [
+        [
+          5,
+          4,
+          6
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "空列表返回空列表",
+      "category": "boundary",
+      "args": [
+        []
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": []
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "所有元素相同",
+      "category": "boundary",
+      "args": [
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          2
+        ]
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "包含负数和零的列表排序",
+      "category": "boundary",
+      "args": [
+        [
+          -1,
+          -5,
+          0
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          -5,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "包含不可哈希元素抛出TypeError",
+      "category": "invalid",
+      "args": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "TypeError"
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "包含不可比较元素抛出TypeError",
+      "category": "invalid",
+      "args": [
+        [
+          1,
+          "a"
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "TypeError"
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "字符串列表按字典序排序",
+      "category": "special",
+      "args": [
+        [
+          "banana",
+          "apple"
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          "apple",
+          "banana"
+        ]
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "浮点数列表应返回精确算术平均值",
+      "category": "boundary",
+      "args": [
+        [
+          1.2,
+          2.3
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": 1.75
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "制表符应被视为空白并合并为空串",
+      "category": "boundary",
+      "args": [
+        "\t"
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": ""
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "去重并保持首次出现顺序",
+      "category": "normal",
+      "args": [
+        [
+          2,
+          1,
+          2,
+          3
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "验证换行符作为空白被合并",
+      "category": "boundary",
+      "args": [
+        "a\nb"
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": "a b"
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "验证去重后保持首次出现顺序（含负数）",
+      "category": "normal",
+      "args": [
+        [
+          0,
+          -1,
+          0,
+          -2,
+          -1
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          0,
+          -1,
+          -2
+        ]
+      }
+    },
+    {
+      "function": "mean",
+      "goal": "验证负浮点数列表的整数除法截断",
+      "category": "boundary",
+      "args": [
+        [
+          -1.5,
+          -0.4
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": -1.0
+      }
+    }
+  ]
+}

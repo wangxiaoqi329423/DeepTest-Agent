@@ -1,0 +1,506 @@
+......F....F..FF..F.FF.....F..F...F....F..FF..F.FF.....F...........F..FF [ 42%]
+..F.FFF...........F.......FF..F.FF.F.F.F......F..F.F..FF..F.FF.....F.... [ 85%]
+..F....F............F.FF                                                 [100%]
+=================================== FAILURES ===================================
+_______________________________ test_m0_007_mean _______________________________
+
+    def test_m0_007_mean():
+>       assert getattr(subject_0, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0
+E       AssertionError: assert 2.5 == 2.0
+E        +  where 2.5 = <function mean at 0x313aa28>(*[[1.5, 2.5, 3.5]], **{})
+E        +    where <function mean at 0x313aa28> = getattr(subject_0, 'mean')
+
+generated/test_generated.py:36: AssertionError
+_________________________ test_m0_012_normalize_spaces _________________________
+
+    def test_m0_012_normalize_spaces():
+>       assert getattr(subject_0, 'normalize_spaces')(*['a\tb'], **{}) == 'a\tb'
+E       AssertionError: assert 'a b' == 'a\tb'
+E         
+E         - a	b
+E         + a b
+
+generated/test_generated.py:56: AssertionError
+_________________________ test_m0_015_unique_in_order __________________________
+
+    def test_m0_015_unique_in_order():
+>       assert getattr(subject_0, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]
+E       assert [3, 1, 2] == [1, 2, 3]
+E         
+E         At index 0 diff: 3 != 1
+E         Use -v to get more diff
+
+generated/test_generated.py:70: AssertionError
+_________________________ test_m0_016_unique_in_order __________________________
+
+    def test_m0_016_unique_in_order():
+>       assert getattr(subject_0, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]
+E       assert [5, 4, 6] == [4, 5, 6]
+E         
+E         At index 0 diff: 5 != 4
+E         Use -v to get more diff
+
+generated/test_generated.py:74: AssertionError
+_________________________ test_m0_019_unique_in_order __________________________
+
+    def test_m0_019_unique_in_order():
+>       assert getattr(subject_0, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]
+E       assert [-1, -5, 0] == [-5, -1, 0]
+E         
+E         At index 0 diff: -1 != -5
+E         Use -v to get more diff
+
+generated/test_generated.py:86: AssertionError
+_________________________ test_m0_021_unique_in_order __________________________
+
+    def test_m0_021_unique_in_order():
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+generated/test_generated.py:95: Failed
+_________________________ test_m0_022_unique_in_order __________________________
+
+    def test_m0_022_unique_in_order():
+>       assert getattr(subject_0, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']
+E       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']
+E         
+E         At index 0 diff: 'banana' != 'apple'
+E         Use -v to get more diff
+
+generated/test_generated.py:100: AssertionError
+_______________________________ test_m0_028_mean _______________________________
+
+    def test_m0_028_mean():
+>       assert getattr(subject_0, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0
+E       AssertionError: assert -0.95 == -1.0
+E        +  where -0.95 = <function mean at 0x313aa28>(*[[-1.5, -0.4]], **{})
+E        +    where <function mean at 0x313aa28> = getattr(subject_0, 'mean')
+
+generated/test_generated.py:124: AssertionError
+_______________________________ test_m1_003_mean _______________________________
+
+    def test_m1_003_mean():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+generated/test_generated.py:139: Failed
+_______________________________ test_m1_007_mean _______________________________
+
+    def test_m1_007_mean():
+>       assert getattr(subject_1, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0
+E       AssertionError: assert 2.5 == 2.0
+E        +  where 2.5 = <function mean at 0x34da0a8>(*[[1.5, 2.5, 3.5]], **{})
+E        +    where <function mean at 0x34da0a8> = getattr(subject_1, 'mean')
+
+generated/test_generated.py:157: AssertionError
+_________________________ test_m1_012_normalize_spaces _________________________
+
+    def test_m1_012_normalize_spaces():
+>       assert getattr(subject_1, 'normalize_spaces')(*['a\tb'], **{}) == 'a\tb'
+E       AssertionError: assert 'a b' == 'a\tb'
+E         
+E         - a	b
+E         + a b
+
+generated/test_generated.py:177: AssertionError
+_________________________ test_m1_015_unique_in_order __________________________
+
+    def test_m1_015_unique_in_order():
+>       assert getattr(subject_1, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]
+E       assert [3, 1, 2] == [1, 2, 3]
+E         
+E         At index 0 diff: 3 != 1
+E         Use -v to get more diff
+
+generated/test_generated.py:191: AssertionError
+_________________________ test_m1_016_unique_in_order __________________________
+
+    def test_m1_016_unique_in_order():
+>       assert getattr(subject_1, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]
+E       assert [5, 4, 6] == [4, 5, 6]
+E         
+E         At index 0 diff: 5 != 4
+E         Use -v to get more diff
+
+generated/test_generated.py:195: AssertionError
+_________________________ test_m1_019_unique_in_order __________________________
+
+    def test_m1_019_unique_in_order():
+>       assert getattr(subject_1, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]
+E       assert [-1, -5, 0] == [-5, -1, 0]
+E         
+E         At index 0 diff: -1 != -5
+E         Use -v to get more diff
+
+generated/test_generated.py:207: AssertionError
+_________________________ test_m1_021_unique_in_order __________________________
+
+    def test_m1_021_unique_in_order():
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+generated/test_generated.py:216: Failed
+_________________________ test_m1_022_unique_in_order __________________________
+
+    def test_m1_022_unique_in_order():
+>       assert getattr(subject_1, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']
+E       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']
+E         
+E         At index 0 diff: 'banana' != 'apple'
+E         Use -v to get more diff
+
+generated/test_generated.py:221: AssertionError
+_______________________________ test_m1_028_mean _______________________________
+
+    def test_m1_028_mean():
+>       assert getattr(subject_1, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0
+E       AssertionError: assert -0.95 == -1.0
+E        +  where -0.95 = <function mean at 0x34da0a8>(*[[-1.5, -0.4]], **{})
+E        +    where <function mean at 0x34da0a8> = getattr(subject_1, 'mean')
+
+generated/test_generated.py:245: AssertionError
+_________________________ test_m2_012_normalize_spaces _________________________
+
+    def test_m2_012_normalize_spaces():
+>       assert getattr(subject_2, 'normalize_spaces')(*['a\tb'], **{}) == 'a\tb'
+E       AssertionError: assert 'a b' == 'a\tb'
+E         
+E         - a	b
+E         + a b
+
+generated/test_generated.py:298: AssertionError
+_________________________ test_m2_015_unique_in_order __________________________
+
+    def test_m2_015_unique_in_order():
+>       assert getattr(subject_2, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]
+E       assert [3, 1, 2] == [1, 2, 3]
+E         
+E         At index 0 diff: 3 != 1
+E         Use -v to get more diff
+
+generated/test_generated.py:312: AssertionError
+_________________________ test_m2_016_unique_in_order __________________________
+
+    def test_m2_016_unique_in_order():
+>       assert getattr(subject_2, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]
+E       assert [5, 4, 6] == [4, 5, 6]
+E         
+E         At index 0 diff: 5 != 4
+E         Use -v to get more diff
+
+generated/test_generated.py:316: AssertionError
+_________________________ test_m2_019_unique_in_order __________________________
+
+    def test_m2_019_unique_in_order():
+>       assert getattr(subject_2, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]
+E       assert [-1, -5, 0] == [-5, -1, 0]
+E         
+E         At index 0 diff: -1 != -5
+E         Use -v to get more diff
+
+generated/test_generated.py:328: AssertionError
+_________________________ test_m2_021_unique_in_order __________________________
+
+    def test_m2_021_unique_in_order():
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+generated/test_generated.py:337: Failed
+_________________________ test_m2_022_unique_in_order __________________________
+
+    def test_m2_022_unique_in_order():
+>       assert getattr(subject_2, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']
+E       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']
+E         
+E         At index 0 diff: 'banana' != 'apple'
+E         Use -v to get more diff
+
+generated/test_generated.py:342: AssertionError
+_______________________________ test_m2_023_mean _______________________________
+
+    def test_m2_023_mean():
+>       assert getattr(subject_2, 'mean')(*[[1.2, 2.3]], **{}) == 1.75
+E       AssertionError: assert 1.0 == 1.75
+E        +  where 1.0 = <function mean at 0x3350c78>(*[[1.2, 2.3]], **{})
+E        +    where <function mean at 0x3350c78> = getattr(subject_2, 'mean')
+
+generated/test_generated.py:346: AssertionError
+_______________________________ test_m3_007_mean _______________________________
+
+    def test_m3_007_mean():
+>       assert getattr(subject_3, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0
+E       AssertionError: assert 2.5 == 2.0
+E        +  where 2.5 = <function mean at 0x31387b8>(*[[1.5, 2.5, 3.5]], **{})
+E        +    where <function mean at 0x31387b8> = getattr(subject_3, 'mean')
+
+generated/test_generated.py:399: AssertionError
+_________________________ test_m3_015_unique_in_order __________________________
+
+    def test_m3_015_unique_in_order():
+>       assert getattr(subject_3, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]
+E       assert [3, 1, 2] == [1, 2, 3]
+E         
+E         At index 0 diff: 3 != 1
+E         Use -v to get more diff
+
+generated/test_generated.py:433: AssertionError
+_________________________ test_m3_016_unique_in_order __________________________
+
+    def test_m3_016_unique_in_order():
+>       assert getattr(subject_3, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]
+E       assert [5, 4, 6] == [4, 5, 6]
+E         
+E         At index 0 diff: 5 != 4
+E         Use -v to get more diff
+
+generated/test_generated.py:437: AssertionError
+_________________________ test_m3_019_unique_in_order __________________________
+
+    def test_m3_019_unique_in_order():
+>       assert getattr(subject_3, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]
+E       assert [-1, -5, 0] == [-5, -1, 0]
+E         
+E         At index 0 diff: -1 != -5
+E         Use -v to get more diff
+
+generated/test_generated.py:449: AssertionError
+_________________________ test_m3_021_unique_in_order __________________________
+
+    def test_m3_021_unique_in_order():
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+generated/test_generated.py:458: Failed
+_________________________ test_m3_022_unique_in_order __________________________
+
+    def test_m3_022_unique_in_order():
+>       assert getattr(subject_3, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']
+E       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']
+E         
+E         At index 0 diff: 'banana' != 'apple'
+E         Use -v to get more diff
+
+generated/test_generated.py:463: AssertionError
+_________________________ test_m3_024_normalize_spaces _________________________
+
+    def test_m3_024_normalize_spaces():
+>       assert getattr(subject_3, 'normalize_spaces')(*['\t'], **{}) == ''
+E       AssertionError: assert '\t' == ''
+E         
+E         Strings contain only whitespace, escaping them using repr()
+E         - ''
+E         + '\t'
+
+generated/test_generated.py:471: AssertionError
+_________________________ test_m3_026_normalize_spaces _________________________
+
+    def test_m3_026_normalize_spaces():
+>       assert getattr(subject_3, 'normalize_spaces')(*['a\nb'], **{}) == 'a b'
+E       AssertionError: assert 'a\nb' == 'a b'
+E         
+E         - a b
+E         + a
+E         + b
+
+generated/test_generated.py:479: AssertionError
+_______________________________ test_m3_028_mean _______________________________
+
+    def test_m3_028_mean():
+>       assert getattr(subject_3, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0
+E       AssertionError: assert -0.95 == -1.0
+E        +  where -0.95 = <function mean at 0x31387b8>(*[[-1.5, -0.4]], **{})
+E        +    where <function mean at 0x31387b8> = getattr(subject_3, 'mean')
+
+generated/test_generated.py:487: AssertionError
+_______________________________ test_m4_007_mean _______________________________
+
+    def test_m4_007_mean():
+>       assert getattr(subject_4, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0
+E       AssertionError: assert 2.5 == 2.0
+E        +  where 2.5 = <function mean at 0x32cfac8>(*[[1.5, 2.5, 3.5]], **{})
+E        +    where <function mean at 0x32cfac8> = getattr(subject_4, 'mean')
+
+generated/test_generated.py:520: AssertionError
+_________________________ test_m4_010_normalize_spaces _________________________
+
+    def test_m4_010_normalize_spaces():
+>       assert getattr(subject_4, 'normalize_spaces')(*[''], **{}) == ''
+E       AssertionError: assert ' ' == ''
+E         
+E         Strings contain only whitespace, escaping them using repr()
+E         - ''
+E         + ' '
+E         ?  +
+
+generated/test_generated.py:532: AssertionError
+_________________________ test_m4_012_normalize_spaces _________________________
+
+    def test_m4_012_normalize_spaces():
+>       assert getattr(subject_4, 'normalize_spaces')(*['a\tb'], **{}) == 'a\tb'
+E       AssertionError: assert 'a b' == 'a\tb'
+E         
+E         - a	b
+E         + a b
+
+generated/test_generated.py:540: AssertionError
+_________________________ test_m4_015_unique_in_order __________________________
+
+    def test_m4_015_unique_in_order():
+>       assert getattr(subject_4, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]
+E       assert [3, 1, 2] == [1, 2, 3]
+E         
+E         At index 0 diff: 3 != 1
+E         Use -v to get more diff
+
+generated/test_generated.py:554: AssertionError
+_________________________ test_m4_016_unique_in_order __________________________
+
+    def test_m4_016_unique_in_order():
+>       assert getattr(subject_4, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]
+E       assert [5, 4, 6] == [4, 5, 6]
+E         
+E         At index 0 diff: 5 != 4
+E         Use -v to get more diff
+
+generated/test_generated.py:558: AssertionError
+_________________________ test_m4_019_unique_in_order __________________________
+
+    def test_m4_019_unique_in_order():
+>       assert getattr(subject_4, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]
+E       assert [-1, -5, 0] == [-5, -1, 0]
+E         
+E         At index 0 diff: -1 != -5
+E         Use -v to get more diff
+
+generated/test_generated.py:570: AssertionError
+_________________________ test_m4_021_unique_in_order __________________________
+
+    def test_m4_021_unique_in_order():
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+generated/test_generated.py:579: Failed
+_________________________ test_m4_022_unique_in_order __________________________
+
+    def test_m4_022_unique_in_order():
+>       assert getattr(subject_4, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']
+E       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']
+E         
+E         At index 0 diff: 'banana' != 'apple'
+E         Use -v to get more diff
+
+generated/test_generated.py:584: AssertionError
+_______________________________ test_m4_028_mean _______________________________
+
+    def test_m4_028_mean():
+>       assert getattr(subject_4, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0
+E       AssertionError: assert -0.95 == -1.0
+E        +  where -0.95 = <function mean at 0x32cfac8>(*[[-1.5, -0.4]], **{})
+E        +    where <function mean at 0x32cfac8> = getattr(subject_4, 'mean')
+
+generated/test_generated.py:608: AssertionError
+_______________________________ test_m5_007_mean _______________________________
+
+    def test_m5_007_mean():
+>       assert getattr(subject_5, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0
+E       AssertionError: assert 2.5 == 2.0
+E        +  where 2.5 = <function mean at 0x363a438>(*[[1.5, 2.5, 3.5]], **{})
+E        +    where <function mean at 0x363a438> = getattr(subject_5, 'mean')
+
+generated/test_generated.py:641: AssertionError
+_________________________ test_m5_012_normalize_spaces _________________________
+
+    def test_m5_012_normalize_spaces():
+>       assert getattr(subject_5, 'normalize_spaces')(*['a\tb'], **{}) == 'a\tb'
+E       AssertionError: assert 'a b' == 'a\tb'
+E         
+E         - a	b
+E         + a b
+
+generated/test_generated.py:661: AssertionError
+_________________________ test_m5_025_unique_in_order __________________________
+
+    def test_m5_025_unique_in_order():
+>       assert getattr(subject_5, 'unique_in_order')(*[[2, 1, 2, 3]], **{}) == [2, 1, 3]
+E       assert [1, 2, 3] == [2, 1, 3]
+E         
+E         At index 0 diff: 1 != 2
+E         Use -v to get more diff
+
+generated/test_generated.py:717: AssertionError
+_________________________ test_m5_027_unique_in_order __________________________
+
+    def test_m5_027_unique_in_order():
+>       assert getattr(subject_5, 'unique_in_order')(*[[0, -1, 0, -2, -1]], **{}) == [0, -1, -2]
+E       assert [-2, -1, 0] == [0, -1, -2]
+E         
+E         At index 0 diff: -2 != 0
+E         Use -v to get more diff
+
+generated/test_generated.py:725: AssertionError
+_______________________________ test_m5_028_mean _______________________________
+
+    def test_m5_028_mean():
+>       assert getattr(subject_5, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0
+E       AssertionError: assert -0.95 == -1.0
+E        +  where -0.95 = <function mean at 0x363a438>(*[[-1.5, -0.4]], **{})
+E        +    where <function mean at 0x363a438> = getattr(subject_5, 'mean')
+
+generated/test_generated.py:729: AssertionError
+=========================== short test summary info ============================
+FAILED generated/test_generated.py::test_m0_007_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m0_012_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m0_015_unique_in_order - assert [3, ...
+FAILED generated/test_generated.py::test_m0_016_unique_in_order - assert [5, ...
+FAILED generated/test_generated.py::test_m0_019_unique_in_order - assert [-1,...
+FAILED generated/test_generated.py::test_m0_021_unique_in_order - Failed: DID...
+FAILED generated/test_generated.py::test_m0_022_unique_in_order - AssertionEr...
+FAILED generated/test_generated.py::test_m0_028_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m1_003_mean - Failed: DID NOT RAISE ...
+FAILED generated/test_generated.py::test_m1_007_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m1_012_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m1_015_unique_in_order - assert [3, ...
+FAILED generated/test_generated.py::test_m1_016_unique_in_order - assert [5, ...
+FAILED generated/test_generated.py::test_m1_019_unique_in_order - assert [-1,...
+FAILED generated/test_generated.py::test_m1_021_unique_in_order - Failed: DID...
+FAILED generated/test_generated.py::test_m1_022_unique_in_order - AssertionEr...
+FAILED generated/test_generated.py::test_m1_028_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m2_012_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m2_015_unique_in_order - assert [3, ...
+FAILED generated/test_generated.py::test_m2_016_unique_in_order - assert [5, ...
+FAILED generated/test_generated.py::test_m2_019_unique_in_order - assert [-1,...
+FAILED generated/test_generated.py::test_m2_021_unique_in_order - Failed: DID...
+FAILED generated/test_generated.py::test_m2_022_unique_in_order - AssertionEr...
+FAILED generated/test_generated.py::test_m2_023_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m3_007_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m3_015_unique_in_order - assert [3, ...
+FAILED generated/test_generated.py::test_m3_016_unique_in_order - assert [5, ...
+FAILED generated/test_generated.py::test_m3_019_unique_in_order - assert [-1,...
+FAILED generated/test_generated.py::test_m3_021_unique_in_order - Failed: DID...
+FAILED generated/test_generated.py::test_m3_022_unique_in_order - AssertionEr...
+FAILED generated/test_generated.py::test_m3_024_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m3_026_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m3_028_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m4_007_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m4_010_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m4_012_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m4_015_unique_in_order - assert [3, ...
+FAILED generated/test_generated.py::test_m4_016_unique_in_order - assert [5, ...
+FAILED generated/test_generated.py::test_m4_019_unique_in_order - assert [-1,...
+FAILED generated/test_generated.py::test_m4_021_unique_in_order - Failed: DID...
+FAILED generated/test_generated.py::test_m4_022_unique_in_order - AssertionEr...
+FAILED generated/test_generated.py::test_m4_028_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m5_007_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m5_012_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m5_025_unique_in_order - assert [1, ...
+FAILED generated/test_generated.py::test_m5_027_unique_in_order - assert [-2,...
+FAILED generated/test_generated.py::test_m5_028_mean - AssertionError: assert...
+47 failed, 121 passed in 4.37s
+
+DEEPTEST_EVENTS={"items": ["generated/test_generated.py::test_m0_001_mean", "generated/test_generated.py::test_m0_002_mean", "generated/test_generated.py::test_m0_003_mean", "generated/test_generated.py::test_m0_004_mean", "generated/test_generated.py::test_m0_005_mean", "generated/test_generated.py::test_m0_006_mean", "generated/test_generated.py::test_m0_007_mean", "generated/test_generated.py::test_m0_008_normalize_spaces", "generated/test_generated.py::test_m0_009_normalize_spaces", "generated/test_generated.py::test_m0_010_normalize_spaces", "generated/test_generated.py::test_m0_011_normalize_spaces", "generated/test_generated.py::test_m0_012_normalize_spaces", "generated/test_generated.py::test_m0_013_normalize_spaces", "generated/test_generated.py::test_m0_014_normalize_spaces", "generated/test_generated.py::test_m0_015_unique_in_order", "generated/test_generated.py::test_m0_016_unique_in_order", "generated/test_generated.py::test_m0_017_unique_in_order", "generated/test_generated.py::test_m0_018_unique_in_order", "generated/test_generated.py::test_m0_019_unique_in_order", "generated/test_generated.py::test_m0_020_unique_in_order", "generated/test_generated.py::test_m0_021_unique_in_order", "generated/test_generated.py::test_m0_022_unique_in_order", "generated/test_generated.py::test_m0_023_mean", "generated/test_generated.py::test_m0_024_normalize_spaces", "generated/test_generated.py::test_m0_025_unique_in_order", "generated/test_generated.py::test_m0_026_normalize_spaces", "generated/test_generated.py::test_m0_027_unique_in_order", "generated/test_generated.py::test_m0_028_mean", "generated/test_generated.py::test_m1_001_mean", "generated/test_generated.py::test_m1_002_mean", "generated/test_generated.py::test_m1_003_mean", "generated/test_generated.py::test_m1_004_mean", "generated/test_generated.py::test_m1_005_mean", "generated/test_generated.py::test_m1_006_mean", "generated/test_generated.py::test_m1_007_mean", "generated/test_generated.py::test_m1_008_normalize_spaces", "generated/test_generated.py::test_m1_009_normalize_spaces", "generated/test_generated.py::test_m1_010_normalize_spaces", "generated/test_generated.py::test_m1_011_normalize_spaces", "generated/test_generated.py::test_m1_012_normalize_spaces", "generated/test_generated.py::test_m1_013_normalize_spaces", "generated/test_generated.py::test_m1_014_normalize_spaces", "generated/test_generated.py::test_m1_015_unique_in_order", "generated/test_generated.py::test_m1_016_unique_in_order", "generated/test_generated.py::test_m1_017_unique_in_order", "generated/test_generated.py::test_m1_018_unique_in_order", "generated/test_generated.py::test_m1_019_unique_in_order", "generated/test_generated.py::test_m1_020_unique_in_order", "generated/test_generated.py::test_m1_021_unique_in_order", "generated/test_generated.py::test_m1_022_unique_in_order", "generated/test_generated.py::test_m1_023_mean", "generated/test_generated.py::test_m1_024_normalize_spaces", "generated/test_generated.py::test_m1_025_unique_in_order", "generated/test_generated.py::test_m1_026_normalize_spaces", "generated/test_generated.py::test_m1_027_unique_in_order", "generated/test_generated.py::test_m1_028_mean", "generated/test_generated.py::test_m2_001_mean", "generated/test_generated.py::test_m2_002_mean", "generated/test_generated.py::test_m2_003_mean", "generated/test_generated.py::test_m2_004_mean", "generated/test_generated.py::test_m2_005_mean", "generated/test_generated.py::test_m2_006_mean", "generated/test_generated.py::test_m2_007_mean", "generated/test_generated.py::test_m2_008_normalize_spaces", "generated/test_generated.py::test_m2_009_normalize_spaces", "generated/test_generated.py::test_m2_010_normalize_spaces", "generated/test_generated.py::test_m2_011_normalize_spaces", "generated/test_generated.py::test_m2_012_normalize_spaces", "generated/test_generated.py::test_m2_013_normalize_spaces", "generated/test_generated.py::test_m2_014_normalize_spaces", "generated/test_generated.py::test_m2_015_unique_in_order", "generated/test_generated.py::test_m2_016_unique_in_order", "generated/test_generated.py::test_m2_017_unique_in_order", "generated/test_generated.py::test_m2_018_unique_in_order", "generated/test_generated.py::test_m2_019_unique_in_order", "generated/test_generated.py::test_m2_020_unique_in_order", "generated/test_generated.py::test_m2_021_unique_in_order", "generated/test_generated.py::test_m2_022_unique_in_order", "generated/test_generated.py::test_m2_023_mean", "generated/test_generated.py::test_m2_024_normalize_spaces", "generated/test_generated.py::test_m2_025_unique_in_order", "generated/test_generated.py::test_m2_026_normalize_spaces", "generated/test_generated.py::test_m2_027_unique_in_order", "generated/test_generated.py::test_m2_028_mean", "generated/test_generated.py::test_m3_001_mean", "generated/test_generated.py::test_m3_002_mean", "generated/test_generated.py::test_m3_003_mean", "generated/test_generated.py::test_m3_004_mean", "generated/test_generated.py::test_m3_005_mean", "generated/test_generated.py::test_m3_006_mean", "generated/test_generated.py::test_m3_007_mean", "generated/test_generated.py::test_m3_008_normalize_spaces", "generated/test_generated.py::test_m3_009_normalize_spaces", "generated/test_generated.py::test_m3_010_normalize_spaces", "generated/test_generated.py::test_m3_011_normalize_spaces", "generated/test_generated.py::test_m3_012_normalize_spaces", "generated/test_generated.py::test_m3_013_normalize_spaces", "generated/test_generated.py::test_m3_014_normalize_spaces", "generated/test_generated.py::test_m3_015_unique_in_order", "generated/test_generated.py::test_m3_016_unique_in_order", "generated/test_generated.py::test_m3_017_unique_in_order", "generated/test_generated.py::test_m3_018_unique_in_order", "generated/test_generated.py::test_m3_019_unique_in_order", "generated/test_generated.py::test_m3_020_unique_in_order", "generated/test_generated.py::test_m3_021_unique_in_order", "generated/test_generated.py::test_m3_022_unique_in_order", "generated/test_generated.py::test_m3_023_mean", "generated/test_generated.py::test_m3_024_normalize_spaces", "generated/test_generated.py::test_m3_025_unique_in_order", "generated/test_generated.py::test_m3_026_normalize_spaces", "generated/test_generated.py::test_m3_027_unique_in_order", "generated/test_generated.py::test_m3_028_mean", "generated/test_generated.py::test_m4_001_mean", "generated/test_generated.py::test_m4_002_mean", "generated/test_generated.py::test_m4_003_mean", "generated/test_generated.py::test_m4_004_mean", "generated/test_generated.py::test_m4_005_mean", "generated/test_generated.py::test_m4_006_mean", "generated/test_generated.py::test_m4_007_mean", "generated/test_generated.py::test_m4_008_normalize_spaces", "generated/test_generated.py::test_m4_009_normalize_spaces", "generated/test_generated.py::test_m4_010_normalize_spaces", "generated/test_generated.py::test_m4_011_normalize_spaces", "generated/test_generated.py::test_m4_012_normalize_spaces", "generated/test_generated.py::test_m4_013_normalize_spaces", "generated/test_generated.py::test_m4_014_normalize_spaces", "generated/test_generated.py::test_m4_015_unique_in_order", "generated/test_generated.py::test_m4_016_unique_in_order", "generated/test_generated.py::test_m4_017_unique_in_order", "generated/test_generated.py::test_m4_018_unique_in_order", "generated/test_generated.py::test_m4_019_unique_in_order", "generated/test_generated.py::test_m4_020_unique_in_order", "generated/test_generated.py::test_m4_021_unique_in_order", "generated/test_generated.py::test_m4_022_unique_in_order", "generated/test_generated.py::test_m4_023_mean", "generated/test_generated.py::test_m4_024_normalize_spaces", "generated/test_generated.py::test_m4_025_unique_in_order", "generated/test_generated.py::test_m4_026_normalize_spaces", "generated/test_generated.py::test_m4_027_unique_in_order", "generated/test_generated.py::test_m4_028_mean", "generated/test_generated.py::test_m5_001_mean", "generated/test_generated.py::test_m5_002_mean", "generated/test_generated.py::test_m5_003_mean", "generated/test_generated.py::test_m5_004_mean", "generated/test_generated.py::test_m5_005_mean", "generated/test_generated.py::test_m5_006_mean", "generated/test_generated.py::test_m5_007_mean", "generated/test_generated.py::test_m5_008_normalize_spaces", "generated/test_generated.py::test_m5_009_normalize_spaces", "generated/test_generated.py::test_m5_010_normalize_spaces", "generated/test_generated.py::test_m5_011_normalize_spaces", "generated/test_generated.py::test_m5_012_normalize_spaces", "generated/test_generated.py::test_m5_013_normalize_spaces", "generated/test_generated.py::test_m5_014_normalize_spaces", "generated/test_generated.py::test_m5_015_unique_in_order", "generated/test_generated.py::test_m5_016_unique_in_order", "generated/test_generated.py::test_m5_017_unique_in_order", "generated/test_generated.py::test_m5_018_unique_in_order", "generated/test_generated.py::test_m5_019_unique_in_order", "generated/test_generated.py::test_m5_020_unique_in_order", "generated/test_generated.py::test_m5_021_unique_in_order", "generated/test_generated.py::test_m5_022_unique_in_order", "generated/test_generated.py::test_m5_023_mean", "generated/test_generated.py::test_m5_024_normalize_spaces", "generated/test_generated.py::test_m5_025_unique_in_order", "generated/test_generated.py::test_m5_026_normalize_spaces", "generated/test_generated.py::test_m5_027_unique_in_order", "generated/test_generated.py::test_m5_028_mean"], "reports": [["generated/test_generated.py::test_m0_001_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_001_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_001_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_003_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_003_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_003_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_004_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_004_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_004_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_005_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_005_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_005_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_006_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_006_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_006_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_007_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_007_mean", "call", "failed", "def test_m0_007_mean():\n>       assert getattr(subject_0, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0\nE       AssertionError: assert 2.5 == 2.0\nE        +  where 2.5 = <function mean at 0x313aa28>(*[[1.5, 2.5, 3.5]], **{})\nE        +    where <function mean at 0x313aa28> = getattr(subject_0, 'mean')\n\ngenerated/test_generated.py:36: AssertionError"], ["generated/test_generated.py::test_m0_007_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_008_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_008_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_008_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_009_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_009_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_009_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_010_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_010_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_010_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_011_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_011_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_011_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_012_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_012_normalize_spaces", "call", "failed", "def test_m0_012_normalize_spaces():\n>       assert getattr(subject_0, 'normalize_spaces')(*['a\\tb'], **{}) == 'a\\tb'\nE       AssertionError: assert 'a b' == 'a\\tb'\nE         \nE         - a\tb\nE         + a b\n\ngenerated/test_generated.py:56: AssertionError"], ["generated/test_generated.py::test_m0_012_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_013_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_013_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_013_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_014_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_014_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_014_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_015_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_015_unique_in_order", "call", "failed", "def test_m0_015_unique_in_order():\n>       assert getattr(subject_0, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:70: AssertionError"], ["generated/test_generated.py::test_m0_015_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_016_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_016_unique_in_order", "call", "failed", "def test_m0_016_unique_in_order():\n>       assert getattr(subject_0, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:74: AssertionError"], ["generated/test_generated.py::test_m0_016_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_017_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_017_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_017_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_018_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_018_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_018_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_019_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_019_unique_in_order", "call", "failed", "def test_m0_019_unique_in_order():\n>       assert getattr(subject_0, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]\nE       assert [-1, -5, 0] == [-5, -1, 0]\nE         \nE         At index 0 diff: -1 != -5\nE         Use -v to get more diff\n\ngenerated/test_generated.py:86: AssertionError"], ["generated/test_generated.py::test_m0_019_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_020_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_020_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_020_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_021_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_021_unique_in_order", "call", "failed", "def test_m0_021_unique_in_order():\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\ngenerated/test_generated.py:95: Failed"], ["generated/test_generated.py::test_m0_021_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_022_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_022_unique_in_order", "call", "failed", "def test_m0_022_unique_in_order():\n>       assert getattr(subject_0, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']\nE       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']\nE         \nE         At index 0 diff: 'banana' != 'apple'\nE         Use -v to get more diff\n\ngenerated/test_generated.py:100: AssertionError"], ["generated/test_generated.py::test_m0_022_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_023_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_023_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_023_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_024_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_024_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_024_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_025_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_025_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_025_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_026_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_026_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_026_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_027_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_027_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_027_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_028_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_028_mean", "call", "failed", "def test_m0_028_mean():\n>       assert getattr(subject_0, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0\nE       AssertionError: assert -0.95 == -1.0\nE        +  where -0.95 = <function mean at 0x313aa28>(*[[-1.5, -0.4]], **{})\nE        +    where <function mean at 0x313aa28> = getattr(subject_0, 'mean')\n\ngenerated/test_generated.py:124: AssertionError"], ["generated/test_generated.py::test_m0_028_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_001_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_001_mean", "call", "passed", ""], ["generated/test_generated.py::test_m1_001_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_002_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_002_mean", "call", "passed", ""], ["generated/test_generated.py::test_m1_002_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_003_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_003_mean", "call", "failed", "def test_m1_003_mean():\n>       with pytest.raises(ValueError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE ValueError\n\ngenerated/test_generated.py:139: Failed"], ["generated/test_generated.py::test_m1_003_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_004_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_004_mean", "call", "passed", ""], ["generated/test_generated.py::test_m1_004_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_005_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_005_mean", "call", "passed", ""], ["generated/test_generated.py::test_m1_005_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_006_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_006_mean", "call", "passed", ""], ["generated/test_generated.py::test_m1_006_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_007_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_007_mean", "call", "failed", "def test_m1_007_mean():\n>       assert getattr(subject_1, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0\nE       AssertionError: assert 2.5 == 2.0\nE        +  where 2.5 = <function mean at 0x34da0a8>(*[[1.5, 2.5, 3.5]], **{})\nE        +    where <function mean at 0x34da0a8> = getattr(subject_1, 'mean')\n\ngenerated/test_generated.py:157: AssertionError"], ["generated/test_generated.py::test_m1_007_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_008_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_008_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m1_008_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_009_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_009_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m1_009_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_010_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_010_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m1_010_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_011_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_011_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m1_011_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_012_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_012_normalize_spaces", "call", "failed", "def test_m1_012_normalize_spaces():\n>       assert getattr(subject_1, 'normalize_spaces')(*['a\\tb'], **{}) == 'a\\tb'\nE       AssertionError: assert 'a b' == 'a\\tb'\nE         \nE         - a\tb\nE         + a b\n\ngenerated/test_generated.py:177: AssertionError"], ["generated/test_generated.py::test_m1_012_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_013_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_013_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m1_013_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_014_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_014_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m1_014_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_015_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_015_unique_in_order", "call", "failed", "def test_m1_015_unique_in_order():\n>       assert getattr(subject_1, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:191: AssertionError"], ["generated/test_generated.py::test_m1_015_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_016_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_016_unique_in_order", "call", "failed", "def test_m1_016_unique_in_order():\n>       assert getattr(subject_1, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:195: AssertionError"], ["generated/test_generated.py::test_m1_016_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_017_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_017_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m1_017_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_018_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_018_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m1_018_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_019_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_019_unique_in_order", "call", "failed", "def test_m1_019_unique_in_order():\n>       assert getattr(subject_1, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]\nE       assert [-1, -5, 0] == [-5, -1, 0]\nE         \nE         At index 0 diff: -1 != -5\nE         Use -v to get more diff\n\ngenerated/test_generated.py:207: AssertionError"], ["generated/test_generated.py::test_m1_019_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_020_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_020_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m1_020_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_021_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_021_unique_in_order", "call", "failed", "def test_m1_021_unique_in_order():\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\ngenerated/test_generated.py:216: Failed"], ["generated/test_generated.py::test_m1_021_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_022_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_022_unique_in_order", "call", "failed", "def test_m1_022_unique_in_order():\n>       assert getattr(subject_1, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']\nE       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']\nE         \nE         At index 0 diff: 'banana' != 'apple'\nE         Use -v to get more diff\n\ngenerated/test_generated.py:221: AssertionError"], ["generated/test_generated.py::test_m1_022_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_023_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_023_mean", "call", "passed", ""], ["generated/test_generated.py::test_m1_023_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_024_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_024_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m1_024_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_025_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_025_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m1_025_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_026_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m1_026_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m1_026_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_027_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m1_027_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m1_027_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m1_028_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m1_028_mean", "call", "failed", "def test_m1_028_mean():\n>       assert getattr(subject_1, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0\nE       AssertionError: assert -0.95 == -1.0\nE        +  where -0.95 = <function mean at 0x34da0a8>(*[[-1.5, -0.4]], **{})\nE        +    where <function mean at 0x34da0a8> = getattr(subject_1, 'mean')\n\ngenerated/test_generated.py:245: AssertionError"], ["generated/test_generated.py::test_m1_028_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_001_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_001_mean", "call", "passed", ""], ["generated/test_generated.py::test_m2_001_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_002_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_002_mean", "call", "passed", ""], ["generated/test_generated.py::test_m2_002_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_003_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_003_mean", "call", "passed", ""], ["generated/test_generated.py::test_m2_003_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_004_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_004_mean", "call", "passed", ""], ["generated/test_generated.py::test_m2_004_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_005_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_005_mean", "call", "passed", ""], ["generated/test_generated.py::test_m2_005_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_006_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_006_mean", "call", "passed", ""], ["generated/test_generated.py::test_m2_006_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_007_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_007_mean", "call", "passed", ""], ["generated/test_generated.py::test_m2_007_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_008_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_008_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m2_008_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_009_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_009_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m2_009_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_010_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_010_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m2_010_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_011_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_011_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m2_011_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_012_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_012_normalize_spaces", "call", "failed", "def test_m2_012_normalize_spaces():\n>       assert getattr(subject_2, 'normalize_spaces')(*['a\\tb'], **{}) == 'a\\tb'\nE       AssertionError: assert 'a b' == 'a\\tb'\nE         \nE         - a\tb\nE         + a b\n\ngenerated/test_generated.py:298: AssertionError"], ["generated/test_generated.py::test_m2_012_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_013_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_013_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m2_013_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_014_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_014_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m2_014_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_015_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_015_unique_in_order", "call", "failed", "def test_m2_015_unique_in_order():\n>       assert getattr(subject_2, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:312: AssertionError"], ["generated/test_generated.py::test_m2_015_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_016_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_016_unique_in_order", "call", "failed", "def test_m2_016_unique_in_order():\n>       assert getattr(subject_2, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:316: AssertionError"], ["generated/test_generated.py::test_m2_016_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_017_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_017_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m2_017_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_018_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_018_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m2_018_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_019_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_019_unique_in_order", "call", "failed", "def test_m2_019_unique_in_order():\n>       assert getattr(subject_2, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]\nE       assert [-1, -5, 0] == [-5, -1, 0]\nE         \nE         At index 0 diff: -1 != -5\nE         Use -v to get more diff\n\ngenerated/test_generated.py:328: AssertionError"], ["generated/test_generated.py::test_m2_019_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_020_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_020_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m2_020_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_021_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_021_unique_in_order", "call", "failed", "def test_m2_021_unique_in_order():\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\ngenerated/test_generated.py:337: Failed"], ["generated/test_generated.py::test_m2_021_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_022_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_022_unique_in_order", "call", "failed", "def test_m2_022_unique_in_order():\n>       assert getattr(subject_2, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']\nE       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']\nE         \nE         At index 0 diff: 'banana' != 'apple'\nE         Use -v to get more diff\n\ngenerated/test_generated.py:342: AssertionError"], ["generated/test_generated.py::test_m2_022_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_023_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_023_mean", "call", "failed", "def test_m2_023_mean():\n>       assert getattr(subject_2, 'mean')(*[[1.2, 2.3]], **{}) == 1.75\nE       AssertionError: assert 1.0 == 1.75\nE        +  where 1.0 = <function mean at 0x3350c78>(*[[1.2, 2.3]], **{})\nE        +    where <function mean at 0x3350c78> = getattr(subject_2, 'mean')\n\ngenerated/test_generated.py:346: AssertionError"], ["generated/test_generated.py::test_m2_023_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_024_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_024_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m2_024_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_025_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_025_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m2_025_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_026_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m2_026_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m2_026_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_027_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m2_027_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m2_027_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m2_028_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m2_028_mean", "call", "passed", ""], ["generated/test_generated.py::test_m2_028_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_001_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_001_mean", "call", "passed", ""], ["generated/test_generated.py::test_m3_001_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_002_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_002_mean", "call", "passed", ""], ["generated/test_generated.py::test_m3_002_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_003_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_003_mean", "call", "passed", ""], ["generated/test_generated.py::test_m3_003_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_004_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_004_mean", "call", "passed", ""], ["generated/test_generated.py::test_m3_004_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_005_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_005_mean", "call", "passed", ""], ["generated/test_generated.py::test_m3_005_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_006_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_006_mean", "call", "passed", ""], ["generated/test_generated.py::test_m3_006_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_007_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_007_mean", "call", "failed", "def test_m3_007_mean():\n>       assert getattr(subject_3, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0\nE       AssertionError: assert 2.5 == 2.0\nE        +  where 2.5 = <function mean at 0x31387b8>(*[[1.5, 2.5, 3.5]], **{})\nE        +    where <function mean at 0x31387b8> = getattr(subject_3, 'mean')\n\ngenerated/test_generated.py:399: AssertionError"], ["generated/test_generated.py::test_m3_007_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_008_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_008_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m3_008_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_009_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_009_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m3_009_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_010_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_010_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m3_010_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_011_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_011_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m3_011_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_012_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_012_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m3_012_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_013_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_013_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m3_013_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_014_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_014_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m3_014_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_015_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_015_unique_in_order", "call", "failed", "def test_m3_015_unique_in_order():\n>       assert getattr(subject_3, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:433: AssertionError"], ["generated/test_generated.py::test_m3_015_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_016_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_016_unique_in_order", "call", "failed", "def test_m3_016_unique_in_order():\n>       assert getattr(subject_3, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:437: AssertionError"], ["generated/test_generated.py::test_m3_016_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_017_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_017_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m3_017_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_018_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_018_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m3_018_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_019_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_019_unique_in_order", "call", "failed", "def test_m3_019_unique_in_order():\n>       assert getattr(subject_3, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]\nE       assert [-1, -5, 0] == [-5, -1, 0]\nE         \nE         At index 0 diff: -1 != -5\nE         Use -v to get more diff\n\ngenerated/test_generated.py:449: AssertionError"], ["generated/test_generated.py::test_m3_019_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_020_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_020_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m3_020_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_021_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_021_unique_in_order", "call", "failed", "def test_m3_021_unique_in_order():\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\ngenerated/test_generated.py:458: Failed"], ["generated/test_generated.py::test_m3_021_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_022_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_022_unique_in_order", "call", "failed", "def test_m3_022_unique_in_order():\n>       assert getattr(subject_3, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']\nE       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']\nE         \nE         At index 0 diff: 'banana' != 'apple'\nE         Use -v to get more diff\n\ngenerated/test_generated.py:463: AssertionError"], ["generated/test_generated.py::test_m3_022_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_023_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_023_mean", "call", "passed", ""], ["generated/test_generated.py::test_m3_023_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_024_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_024_normalize_spaces", "call", "failed", "def test_m3_024_normalize_spaces():\n>       assert getattr(subject_3, 'normalize_spaces')(*['\\t'], **{}) == ''\nE       AssertionError: assert '\\t' == ''\nE         \nE         Strings contain only whitespace, escaping them using repr()\nE         - ''\nE         + '\\t'\n\ngenerated/test_generated.py:471: AssertionError"], ["generated/test_generated.py::test_m3_024_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_025_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_025_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m3_025_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_026_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m3_026_normalize_spaces", "call", "failed", "def test_m3_026_normalize_spaces():\n>       assert getattr(subject_3, 'normalize_spaces')(*['a\\nb'], **{}) == 'a b'\nE       AssertionError: assert 'a\\nb' == 'a b'\nE         \nE         - a b\nE         + a\nE         + b\n\ngenerated/test_generated.py:479: AssertionError"], ["generated/test_generated.py::test_m3_026_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_027_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m3_027_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m3_027_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m3_028_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m3_028_mean", "call", "failed", "def test_m3_028_mean():\n>       assert getattr(subject_3, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0\nE       AssertionError: assert -0.95 == -1.0\nE        +  where -0.95 = <function mean at 0x31387b8>(*[[-1.5, -0.4]], **{})\nE        +    where <function mean at 0x31387b8> = getattr(subject_3, 'mean')\n\ngenerated/test_generated.py:487: AssertionError"], ["generated/test_generated.py::test_m3_028_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_001_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_001_mean", "call", "passed", ""], ["generated/test_generated.py::test_m4_001_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_002_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_002_mean", "call", "passed", ""], ["generated/test_generated.py::test_m4_002_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_003_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_003_mean", "call", "passed", ""], ["generated/test_generated.py::test_m4_003_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_004_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_004_mean", "call", "passed", ""], ["generated/test_generated.py::test_m4_004_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_005_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_005_mean", "call", "passed", ""], ["generated/test_generated.py::test_m4_005_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_006_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_006_mean", "call", "passed", ""], ["generated/test_generated.py::test_m4_006_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_007_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_007_mean", "call", "failed", "def test_m4_007_mean():\n>       assert getattr(subject_4, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0\nE       AssertionError: assert 2.5 == 2.0\nE        +  where 2.5 = <function mean at 0x32cfac8>(*[[1.5, 2.5, 3.5]], **{})\nE        +    where <function mean at 0x32cfac8> = getattr(subject_4, 'mean')\n\ngenerated/test_generated.py:520: AssertionError"], ["generated/test_generated.py::test_m4_007_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_008_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_008_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m4_008_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_009_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_009_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m4_009_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_010_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_010_normalize_spaces", "call", "failed", "def test_m4_010_normalize_spaces():\n>       assert getattr(subject_4, 'normalize_spaces')(*[''], **{}) == ''\nE       AssertionError: assert ' ' == ''\nE         \nE         Strings contain only whitespace, escaping them using repr()\nE         - ''\nE         + ' '\nE         ?  +\n\ngenerated/test_generated.py:532: AssertionError"], ["generated/test_generated.py::test_m4_010_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_011_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_011_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m4_011_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_012_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_012_normalize_spaces", "call", "failed", "def test_m4_012_normalize_spaces():\n>       assert getattr(subject_4, 'normalize_spaces')(*['a\\tb'], **{}) == 'a\\tb'\nE       AssertionError: assert 'a b' == 'a\\tb'\nE         \nE         - a\tb\nE         + a b\n\ngenerated/test_generated.py:540: AssertionError"], ["generated/test_generated.py::test_m4_012_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_013_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_013_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m4_013_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_014_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_014_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m4_014_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_015_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_015_unique_in_order", "call", "failed", "def test_m4_015_unique_in_order():\n>       assert getattr(subject_4, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:554: AssertionError"], ["generated/test_generated.py::test_m4_015_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_016_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_016_unique_in_order", "call", "failed", "def test_m4_016_unique_in_order():\n>       assert getattr(subject_4, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:558: AssertionError"], ["generated/test_generated.py::test_m4_016_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_017_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_017_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m4_017_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_018_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_018_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m4_018_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_019_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_019_unique_in_order", "call", "failed", "def test_m4_019_unique_in_order():\n>       assert getattr(subject_4, 'unique_in_order')(*[[-1, -5, 0]], **{}) == [-5, -1, 0]\nE       assert [-1, -5, 0] == [-5, -1, 0]\nE         \nE         At index 0 diff: -1 != -5\nE         Use -v to get more diff\n\ngenerated/test_generated.py:570: AssertionError"], ["generated/test_generated.py::test_m4_019_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_020_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_020_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m4_020_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_021_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_021_unique_in_order", "call", "failed", "def test_m4_021_unique_in_order():\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\ngenerated/test_generated.py:579: Failed"], ["generated/test_generated.py::test_m4_021_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_022_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_022_unique_in_order", "call", "failed", "def test_m4_022_unique_in_order():\n>       assert getattr(subject_4, 'unique_in_order')(*[['banana', 'apple']], **{}) == ['apple', 'banana']\nE       AssertionError: assert ['banana', 'apple'] == ['apple', 'banana']\nE         \nE         At index 0 diff: 'banana' != 'apple'\nE         Use -v to get more diff\n\ngenerated/test_generated.py:584: AssertionError"], ["generated/test_generated.py::test_m4_022_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_023_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_023_mean", "call", "passed", ""], ["generated/test_generated.py::test_m4_023_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_024_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_024_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m4_024_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_025_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_025_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m4_025_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_026_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m4_026_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m4_026_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_027_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m4_027_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m4_027_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m4_028_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m4_028_mean", "call", "failed", "def test_m4_028_mean():\n>       assert getattr(subject_4, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0\nE       AssertionError: assert -0.95 == -1.0\nE        +  where -0.95 = <function mean at 0x32cfac8>(*[[-1.5, -0.4]], **{})\nE        +    where <function mean at 0x32cfac8> = getattr(subject_4, 'mean')\n\ngenerated/test_generated.py:608: AssertionError"], ["generated/test_generated.py::test_m4_028_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_001_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_001_mean", "call", "passed", ""], ["generated/test_generated.py::test_m5_001_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_002_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_002_mean", "call", "passed", ""], ["generated/test_generated.py::test_m5_002_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_003_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_003_mean", "call", "passed", ""], ["generated/test_generated.py::test_m5_003_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_004_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_004_mean", "call", "passed", ""], ["generated/test_generated.py::test_m5_004_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_005_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_005_mean", "call", "passed", ""], ["generated/test_generated.py::test_m5_005_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_006_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_006_mean", "call", "passed", ""], ["generated/test_generated.py::test_m5_006_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_007_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_007_mean", "call", "failed", "def test_m5_007_mean():\n>       assert getattr(subject_5, 'mean')(*[[1.5, 2.5, 3.5]], **{}) == 2.0\nE       AssertionError: assert 2.5 == 2.0\nE        +  where 2.5 = <function mean at 0x363a438>(*[[1.5, 2.5, 3.5]], **{})\nE        +    where <function mean at 0x363a438> = getattr(subject_5, 'mean')\n\ngenerated/test_generated.py:641: AssertionError"], ["generated/test_generated.py::test_m5_007_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_008_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_008_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m5_008_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_009_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_009_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m5_009_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_010_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_010_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m5_010_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_011_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_011_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m5_011_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_012_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_012_normalize_spaces", "call", "failed", "def test_m5_012_normalize_spaces():\n>       assert getattr(subject_5, 'normalize_spaces')(*['a\\tb'], **{}) == 'a\\tb'\nE       AssertionError: assert 'a b' == 'a\\tb'\nE         \nE         - a\tb\nE         + a b\n\ngenerated/test_generated.py:661: AssertionError"], ["generated/test_generated.py::test_m5_012_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_013_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_013_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m5_013_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_014_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_014_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m5_014_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_015_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_015_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m5_015_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_016_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_016_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m5_016_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_017_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_017_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m5_017_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_018_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_018_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m5_018_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_019_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_019_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m5_019_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_020_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_020_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m5_020_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_021_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_021_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m5_021_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_022_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_022_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m5_022_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_023_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_023_mean", "call", "passed", ""], ["generated/test_generated.py::test_m5_023_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_024_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_024_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m5_024_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_025_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_025_unique_in_order", "call", "failed", "def test_m5_025_unique_in_order():\n>       assert getattr(subject_5, 'unique_in_order')(*[[2, 1, 2, 3]], **{}) == [2, 1, 3]\nE       assert [1, 2, 3] == [2, 1, 3]\nE         \nE         At index 0 diff: 1 != 2\nE         Use -v to get more diff\n\ngenerated/test_generated.py:717: AssertionError"], ["generated/test_generated.py::test_m5_025_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_026_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m5_026_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m5_026_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_027_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m5_027_unique_in_order", "call", "failed", "def test_m5_027_unique_in_order():\n>       assert getattr(subject_5, 'unique_in_order')(*[[0, -1, 0, -2, -1]], **{}) == [0, -1, -2]\nE       assert [-2, -1, 0] == [0, -1, -2]\nE         \nE         At index 0 diff: -2 != 0\nE         Use -v to get more diff\n\ngenerated/test_generated.py:725: AssertionError"], ["generated/test_generated.py::test_m5_027_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m5_028_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m5_028_mean", "call", "failed", "def test_m5_028_mean():\n>       assert getattr(subject_5, 'mean')(*[[-1.5, -0.4]], **{}) == -1.0\nE       AssertionError: assert -0.95 == -1.0\nE        +  where -0.95 = <function mean at 0x363a438>(*[[-1.5, -0.4]], **{})\nE        +    where <function mean at 0x363a438> = getattr(subject_5, 'mean')\n\ngenerated/test_generated.py:729: AssertionError"], ["generated/test_generated.py::test_m5_028_mean", "teardown", "passed", ""]], "seconds": 4.9036512000000005}

@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "exit_code": 1,
+  "total": 10,
+  "collected": 10,
+  "passed": 7,
+  "failed": 3,
+  "error": 0,
+  "skipped": 0,
+  "failed_tests": [
+    "generated/test_generated.py::test_m0_007_mean",
+    "generated/test_generated.py::test_m0_008_mean",
+    "generated/test_generated.py::test_m0_009_normalize_spaces"
+  ],
+  "outcomes": {
+    "generated/test_generated.py::test_m0_001_mean": "passed",
+    "generated/test_generated.py::test_m0_002_mean": "passed",
+    "generated/test_generated.py::test_m0_003_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_004_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_005_unique_in_order": "passed",
+    "generated/test_generated.py::test_m0_006_unique_in_order": "passed",
+    "generated/test_generated.py::test_m0_007_mean": "failed",
+    "generated/test_generated.py::test_m0_008_mean": "failed",
+    "generated/test_generated.py::test_m0_009_normalize_spaces": "failed",
+    "generated/test_generated.py::test_m0_010_unique_in_order": "passed"
+  },
+  "details": [
+    {
+      "test": "generated/test_generated.py::test_m0_007_mean",
+      "phase": "call",
+      "message": "def test_m0_007_mean():\n>       assert getattr(subject_0, 'mean')(*[[1.2, 2.3]], **{}) == 1.75\nE       AssertionError: assert 1.0 == 1.75\nE        +  where 1.0 = <function mean at 0x3047c28>(*[[1.2, 2.3]], **{})\nE        +    where <function mean at 0x3047c28> = getattr(subject_0, 'mean')\n\ngenerated/test_generated.py:34: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m0_008_mean",
+      "phase": "call",
+      "message": "def test_m0_008_mean():\n>       with pytest.raises(ValueError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE ValueError\n\ngenerated/test_generated.py:38: Failed"
+    },
+    {
+      "test": "generated/test_generated.py::test_m0_009_normalize_spaces",
+      "phase": "call",
+      "message": "def test_m0_009_normalize_spaces():\n>       assert getattr(subject_0, 'normalize_spaces')(*[''], **{}) == ''\nE       AssertionError: assert ' ' == ''\nE         \nE         Strings contain only whitespace, escaping them using repr()\nE         - ''\nE         + ' '\nE         ?  +\n\ngenerated/test_generated.py:43: AssertionError"
+    }
+  ],
+  "pytest_seconds": 1.2916603
+}

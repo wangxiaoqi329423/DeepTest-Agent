@@ -1,0 +1,26 @@
+{
+  "original": {
+    "cases": 28,
+    "combined_failed": 5,
+    "detected": 3,
+    "ids": [
+      "DT-002",
+      "DT-003",
+      "DT-005"
+    ],
+    "reference_failed": 10
+  },
+  "reviewed": {
+    "cases": 28,
+    "combined_failed": 7,
+    "detected": 5,
+    "ids": [
+      "DT-001",
+      "DT-002",
+      "DT-003",
+      "DT-004",
+      "DT-005"
+    ],
+    "reference_failed": 8
+  }
+}

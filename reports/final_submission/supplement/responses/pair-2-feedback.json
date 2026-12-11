@@ -1,0 +1,53 @@
+{
+  "arm": "feedback",
+  "pair": 2,
+  "status": "ok",
+  "cases": [
+    {
+      "function": "mean",
+      "goal": "空列表应引发 ValueError",
+      "category": "boundary",
+      "args": [],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "ValueError"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "空字符串应返回空串",
+      "category": "boundary",
+      "args": [
+        ""
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": ""
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "应按首次出现顺序去重，而不是排序",
+      "category": "normal",
+      "args": [
+        [
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          2,
+          1
+        ]
+      }
+    }
+  ],
+  "seconds": 31.542
+}

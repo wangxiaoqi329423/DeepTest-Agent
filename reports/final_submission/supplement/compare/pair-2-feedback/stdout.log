@@ -1,0 +1,49 @@
+......FFFF                                                               [100%]
+=================================== FAILURES ===================================
+_______________________________ test_m0_007_mean _______________________________
+
+    def test_m0_007_mean():
+>       assert getattr(subject_0, 'mean')(*[[1.2, 2.3]], **{}) == 1.75
+E       AssertionError: assert 1.0 == 1.75
+E        +  where 1.0 = <function mean at 0x3077978>(*[[1.2, 2.3]], **{})
+E        +    where <function mean at 0x3077978> = getattr(subject_0, 'mean')
+
+generated/test_generated.py:34: AssertionError
+_______________________________ test_m0_008_mean _______________________________
+
+    def test_m0_008_mean():
+        with pytest.raises(ValueError):
+>           getattr(subject_0, 'mean')(*[], **{})
+E           TypeError: mean() missing 1 required positional argument: 'values'
+
+generated/test_generated.py:39: TypeError
+_________________________ test_m0_009_normalize_spaces _________________________
+
+    def test_m0_009_normalize_spaces():
+>       assert getattr(subject_0, 'normalize_spaces')(*[''], **{}) == ''
+E       AssertionError: assert ' ' == ''
+E         
+E         Strings contain only whitespace, escaping them using repr()
+E         - ''
+E         + ' '
+E         ?  +
+
+generated/test_generated.py:43: AssertionError
+_________________________ test_m0_010_unique_in_order __________________________
+
+    def test_m0_010_unique_in_order():
+>       assert getattr(subject_0, 'unique_in_order')(*[[2, 1, 2, 1]], **{}) == [2, 1]
+E       assert [1, 2] == [2, 1]
+E         
+E         At index 0 diff: 1 != 2
+E         Use -v to get more diff
+
+generated/test_generated.py:47: AssertionError
+=========================== short test summary info ============================
+FAILED generated/test_generated.py::test_m0_007_mean - AssertionError: assert...
+FAILED generated/test_generated.py::test_m0_008_mean - TypeError: mean() miss...
+FAILED generated/test_generated.py::test_m0_009_normalize_spaces - AssertionE...
+FAILED generated/test_generated.py::test_m0_010_unique_in_order - assert [1, ...
+4 failed, 6 passed in 0.77s
+
+DEEPTEST_EVENTS={"items": ["generated/test_generated.py::test_m0_001_mean", "generated/test_generated.py::test_m0_002_mean", "generated/test_generated.py::test_m0_003_normalize_spaces", "generated/test_generated.py::test_m0_004_normalize_spaces", "generated/test_generated.py::test_m0_005_unique_in_order", "generated/test_generated.py::test_m0_006_unique_in_order", "generated/test_generated.py::test_m0_007_mean", "generated/test_generated.py::test_m0_008_mean", "generated/test_generated.py::test_m0_009_normalize_spaces", "generated/test_generated.py::test_m0_010_unique_in_order"], "reports": [["generated/test_generated.py::test_m0_001_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_001_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_001_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_003_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_003_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_003_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_004_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_004_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_004_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_005_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_005_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_005_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_006_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_006_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_006_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_007_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_007_mean", "call", "failed", "def test_m0_007_mean():\n>       assert getattr(subject_0, 'mean')(*[[1.2, 2.3]], **{}) == 1.75\nE       AssertionError: assert 1.0 == 1.75\nE        +  where 1.0 = <function mean at 0x3077978>(*[[1.2, 2.3]], **{})\nE        +    where <function mean at 0x3077978> = getattr(subject_0, 'mean')\n\ngenerated/test_generated.py:34: AssertionError"], ["generated/test_generated.py::test_m0_007_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_008_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_008_mean", "call", "failed", "def test_m0_008_mean():\n        with pytest.raises(ValueError):\n>           getattr(subject_0, 'mean')(*[], **{})\nE           TypeError: mean() missing 1 required positional argument: 'values'\n\ngenerated/test_generated.py:39: TypeError"], ["generated/test_generated.py::test_m0_008_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_009_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_009_normalize_spaces", "call", "failed", "def test_m0_009_normalize_spaces():\n>       assert getattr(subject_0, 'normalize_spaces')(*[''], **{}) == ''\nE       AssertionError: assert ' ' == ''\nE         \nE         Strings contain only whitespace, escaping them using repr()\nE         - ''\nE         + ' '\nE         ?  +\n\ngenerated/test_generated.py:43: AssertionError"], ["generated/test_generated.py::test_m0_009_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_010_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_010_unique_in_order", "call", "failed", "def test_m0_010_unique_in_order():\n>       assert getattr(subject_0, 'unique_in_order')(*[[2, 1, 2, 1]], **{}) == [2, 1]\nE       assert [1, 2] == [2, 1]\nE         \nE         At index 0 diff: 1 != 2\nE         Use -v to get more diff\n\ngenerated/test_generated.py:47: AssertionError"], ["generated/test_generated.py::test_m0_010_unique_in_order", "teardown", "passed", ""]], "seconds": 1.1830954}

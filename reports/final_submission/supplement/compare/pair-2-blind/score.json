@@ -1,0 +1,36 @@
+{
+  "total": 5,
+  "detected": 3,
+  "undetected": 2,
+  "rate": 0.6,
+  "evidence": {
+    "DT-001": [
+      {
+        "test": "test_m0_008_mean",
+        "round": 1,
+        "mutant_test": "test_m1_008_mean"
+      }
+    ],
+    "DT-002": [
+      {
+        "test": "test_m0_007_mean",
+        "round": 1,
+        "mutant_test": "test_m2_007_mean"
+      }
+    ],
+    "DT-003": [],
+    "DT-004": [],
+    "DT-005": [
+      {
+        "test": "test_m0_010_unique_in_order",
+        "round": 1,
+        "mutant_test": "test_m5_010_unique_in_order"
+      }
+    ]
+  },
+  "reference_failures": [
+    "test_m0_005_unique_in_order",
+    "test_m0_006_unique_in_order",
+    "test_m0_009_normalize_spaces"
+  ]
+}

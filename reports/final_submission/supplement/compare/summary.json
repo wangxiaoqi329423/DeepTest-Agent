@@ -1,0 +1,79 @@
+{
+  "pair-1-blind": {
+    "cases": 10,
+    "combined_failed": 3,
+    "detected": 3,
+    "ids": [
+      "DT-001",
+      "DT-002",
+      "DT-004"
+    ],
+    "reference_failed": 2
+  },
+  "pair-1-feedback": {
+    "cases": 10,
+    "combined_failed": 4,
+    "detected": 3,
+    "ids": [
+      "DT-002",
+      "DT-004",
+      "DT-005"
+    ],
+    "reference_failed": 3
+  },
+  "pair-2-blind": {
+    "cases": 10,
+    "combined_failed": 4,
+    "detected": 3,
+    "ids": [
+      "DT-001",
+      "DT-002",
+      "DT-005"
+    ],
+    "reference_failed": 3
+  },
+  "pair-2-feedback": {
+    "cases": 10,
+    "combined_failed": 4,
+    "detected": 3,
+    "ids": [
+      "DT-002",
+      "DT-004",
+      "DT-005"
+    ],
+    "reference_failed": 3
+  },
+  "pair-3-blind": {
+    "cases": 10,
+    "combined_failed": 4,
+    "detected": 4,
+    "ids": [
+      "DT-001",
+      "DT-002",
+      "DT-004",
+      "DT-005"
+    ],
+    "reference_failed": 2
+  },
+  "pair-3-feedback": {
+    "cases": 10,
+    "combined_failed": 4,
+    "detected": 4,
+    "ids": [
+      "DT-001",
+      "DT-002",
+      "DT-004",
+      "DT-005"
+    ],
+    "reference_failed": 2
+  },
+  "seed": {
+    "cases": 7,
+    "combined_failed": 1,
+    "detected": 1,
+    "ids": [
+      "DT-002"
+    ],
+    "reference_failed": 2
+  }
+}

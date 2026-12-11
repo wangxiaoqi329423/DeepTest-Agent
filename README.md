@@ -8,6 +8,10 @@
 
 支持 DeepSeek 源码分析、Pytest 生成、WASI 隔离执行及多轮反馈。原有单轮测试和基础工具仍可单独使用。
 
+## 补充实验与复验
+
+[三对同预算反馈实验与契约复核实验](reports/final_submission/supplement/README.md)附有模型回复、生成的测试、WASI 执行日志和逐缺陷见证。在项目根目录运行 `python experiments/audit_supplement.py` 可离线核验全部新增结果。
+
 ## 第三阶段：自主测试与缺陷实验
 
 ```powershell

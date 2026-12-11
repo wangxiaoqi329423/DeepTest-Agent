@@ -1,0 +1,56 @@
+{
+  "arm": "blind",
+  "pair": 2,
+  "status": "ok",
+  "cases": [
+    {
+      "function": "mean",
+      "goal": "验证空列表引发 ValueError",
+      "category": "invalid",
+      "args": [
+        []
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "ValueError"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "合并制表符和换行符等连续空白并移除首尾空白",
+      "category": "special",
+      "args": [
+        "\\t hello \\n world  "
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": "hello world"
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "验证按首次出现顺序返出去重后的列表而非排序",
+      "category": "normal",
+      "args": [
+        [
+          3,
+          1,
+          2,
+          1
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": [
+          3,
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "seconds": 63.883
+}

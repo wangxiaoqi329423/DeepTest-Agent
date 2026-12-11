@@ -1,0 +1,16 @@
+......F                                                                  [100%]
+=================================== FAILURES ===================================
+_______________________________ test_m0_007_mean _______________________________
+
+    def test_m0_007_mean():
+>       assert getattr(subject_0, 'mean')(*[[1.2, 2.3]], **{}) == 1.75
+E       AssertionError: assert 1.0 == 1.75
+E        +  where 1.0 = <function mean at 0x30a4c58>(*[[1.2, 2.3]], **{})
+E        +    where <function mean at 0x30a4c58> = getattr(subject_0, 'mean')
+
+generated/test_generated.py:34: AssertionError
+=========================== short test summary info ============================
+FAILED generated/test_generated.py::test_m0_007_mean - AssertionError: assert...
+1 failed, 6 passed in 0.63s
+
+DEEPTEST_EVENTS={"items": ["generated/test_generated.py::test_m0_001_mean", "generated/test_generated.py::test_m0_002_mean", "generated/test_generated.py::test_m0_003_normalize_spaces", "generated/test_generated.py::test_m0_004_normalize_spaces", "generated/test_generated.py::test_m0_005_unique_in_order", "generated/test_generated.py::test_m0_006_unique_in_order", "generated/test_generated.py::test_m0_007_mean"], "reports": [["generated/test_generated.py::test_m0_001_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_001_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_001_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "call", "passed", ""], ["generated/test_generated.py::test_m0_002_mean", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_003_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_003_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_003_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_004_normalize_spaces", "setup", "passed", ""], ["generated/test_generated.py::test_m0_004_normalize_spaces", "call", "passed", ""], ["generated/test_generated.py::test_m0_004_normalize_spaces", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_005_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_005_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_005_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_006_unique_in_order", "setup", "passed", ""], ["generated/test_generated.py::test_m0_006_unique_in_order", "call", "passed", ""], ["generated/test_generated.py::test_m0_006_unique_in_order", "teardown", "passed", ""], ["generated/test_generated.py::test_m0_007_mean", "setup", "passed", ""], ["generated/test_generated.py::test_m0_007_mean", "call", "failed", "def test_m0_007_mean():\n>       assert getattr(subject_0, 'mean')(*[[1.2, 2.3]], **{}) == 1.75\nE       AssertionError: assert 1.0 == 1.75\nE        +  where 1.0 = <function mean at 0x30a4c58>(*[[1.2, 2.3]], **{})\nE        +    where <function mean at 0x30a4c58> = getattr(subject_0, 'mean')\n\ngenerated/test_generated.py:34: AssertionError"], ["generated/test_generated.py::test_m0_007_mean", "teardown", "passed", ""]], "seconds": 1.0059532999999998}

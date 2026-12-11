@@ -1,0 +1,410 @@
+{
+  "reference/example.py": {
+    "functions": [
+      {
+        "name": "mean",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[float]"
+          }
+        ],
+        "returns": "float，返回 sum(values) // len(values) 的结果（算术平均数向下取整）；空列表返回 0.0",
+        "logic": "函数首先检查 values 是否为空，若为空则直接返回 0.0；否则计算 sum(values) 并使用整数除法 // 除以 len(values) 并返回结果。注意：实现使用整数除法，结果向下取整；且文档字符串声称空列表引发 ValueError 但实际代码返回 0.0。",
+        "exceptions": [
+          "TypeError：当 values 中包含非数值类型（如字符串）时，sum(values) 会抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含非数值元素的列表",
+          "包含负数和零的列表",
+          "单元素列表",
+          "浮点数列表（整数除法导致截断）"
+        ]
+      },
+      {
+        "name": "normalize_spaces",
+        "parameters": [
+          {
+            "name": "text",
+            "type": "str"
+          }
+        ],
+        "returns": "str，处理后的字符串；空字符串返回单个空格 ' '",
+        "logic": "函数首先检查 text 是否为空字符串，若是则返回单个空格；然后使用 isinstance 检查 text 是否为字符串，若不是则抛出 TypeError；否则使用 split(' ') 按单个空格分割字符串，过滤掉空字符串元素，再用单个空格连接剩余元素。注意：该实现仅合并连续空格，不处理制表符、换行符等其他空白字符；且文档字符串声称空字符串得到空串但实际返回空格。",
+        "exceptions": [
+          "TypeError：当 text 不是字符串类型时抛出"
+        ],
+        "boundaries": [
+          "空字符串",
+          "连续多个空格",
+          "包含制表符或换行符等非空格空白",
+          "非字符串输入",
+          "全部为空格"
+        ]
+      },
+      {
+        "name": "unique_in_order",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[int]"
+          }
+        ],
+        "returns": "list[int]，排序后的唯一元素列表；空列表返回空列表",
+        "logic": "函数使用 dict.fromkeys(values) 去除 values 中的重复元素并保持插入顺序（Python 3.7+），然后对字典的键进行 sorted 排序，返回排序后的列表。注意：文档字符串声称按首次出现顺序返回，但实现返回排序结果。",
+        "exceptions": [
+          "TypeError：当 values 中包含不可哈希元素（如列表、字典）时，dict.fromkeys 抛出 TypeError",
+          "TypeError：当 values 中包含不可比较的元素（如整数和字符串混合）时，sorted 抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含重复元素的列表",
+          "包含不可哈希元素的列表",
+          "包含不可比较元素的列表",
+          "包含负数和零的列表"
+        ]
+      }
+    ]
+  },
+  "DT_001/example.py": {
+    "functions": [
+      {
+        "name": "mean",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[float]"
+          }
+        ],
+        "returns": "float，返回 sum(values) // len(values) 的结果（算术平均数向下取整）；空列表返回 0.0",
+        "logic": "函数首先检查 values 是否为空，若为空则直接返回 0.0；否则计算 sum(values) 并使用整数除法 // 除以 len(values) 并返回结果。注意：实现使用整数除法，结果向下取整；且文档字符串声称空列表引发 ValueError 但实际代码返回 0.0。",
+        "exceptions": [
+          "TypeError：当 values 中包含非数值类型（如字符串）时，sum(values) 会抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含非数值元素的列表",
+          "包含负数和零的列表",
+          "单元素列表",
+          "浮点数列表（整数除法导致截断）"
+        ]
+      },
+      {
+        "name": "normalize_spaces",
+        "parameters": [
+          {
+            "name": "text",
+            "type": "str"
+          }
+        ],
+        "returns": "str，处理后的字符串；空字符串返回单个空格 ' '",
+        "logic": "函数首先检查 text 是否为空字符串，若是则返回单个空格；然后使用 isinstance 检查 text 是否为字符串，若不是则抛出 TypeError；否则使用 split(' ') 按单个空格分割字符串，过滤掉空字符串元素，再用单个空格连接剩余元素。注意：该实现仅合并连续空格，不处理制表符、换行符等其他空白字符；且文档字符串声称空字符串得到空串但实际返回空格。",
+        "exceptions": [
+          "TypeError：当 text 不是字符串类型时抛出"
+        ],
+        "boundaries": [
+          "空字符串",
+          "连续多个空格",
+          "包含制表符或换行符等非空格空白",
+          "非字符串输入",
+          "全部为空格"
+        ]
+      },
+      {
+        "name": "unique_in_order",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[int]"
+          }
+        ],
+        "returns": "list[int]，排序后的唯一元素列表；空列表返回空列表",
+        "logic": "函数使用 dict.fromkeys(values) 去除 values 中的重复元素并保持插入顺序（Python 3.7+），然后对字典的键进行 sorted 排序，返回排序后的列表。注意：文档字符串声称按首次出现顺序返回，但实现返回排序结果。",
+        "exceptions": [
+          "TypeError：当 values 中包含不可哈希元素（如列表、字典）时，dict.fromkeys 抛出 TypeError",
+          "TypeError：当 values 中包含不可比较的元素（如整数和字符串混合）时，sorted 抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含重复元素的列表",
+          "包含不可哈希元素的列表",
+          "包含不可比较元素的列表",
+          "包含负数和零的列表"
+        ]
+      }
+    ]
+  },
+  "DT_002/example.py": {
+    "functions": [
+      {
+        "name": "mean",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[float]"
+          }
+        ],
+        "returns": "float，返回 sum(values) // len(values) 的结果（算术平均数向下取整）；空列表返回 0.0",
+        "logic": "函数首先检查 values 是否为空，若为空则直接返回 0.0；否则计算 sum(values) 并使用整数除法 // 除以 len(values) 并返回结果。注意：实现使用整数除法，结果向下取整；且文档字符串声称空列表引发 ValueError 但实际代码返回 0.0。",
+        "exceptions": [
+          "TypeError：当 values 中包含非数值类型（如字符串）时，sum(values) 会抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含非数值元素的列表",
+          "包含负数和零的列表",
+          "单元素列表",
+          "浮点数列表（整数除法导致截断）"
+        ]
+      },
+      {
+        "name": "normalize_spaces",
+        "parameters": [
+          {
+            "name": "text",
+            "type": "str"
+          }
+        ],
+        "returns": "str，处理后的字符串；空字符串返回单个空格 ' '",
+        "logic": "函数首先检查 text 是否为空字符串，若是则返回单个空格；然后使用 isinstance 检查 text 是否为字符串，若不是则抛出 TypeError；否则使用 split(' ') 按单个空格分割字符串，过滤掉空字符串元素，再用单个空格连接剩余元素。注意：该实现仅合并连续空格，不处理制表符、换行符等其他空白字符；且文档字符串声称空字符串得到空串但实际返回空格。",
+        "exceptions": [
+          "TypeError：当 text 不是字符串类型时抛出"
+        ],
+        "boundaries": [
+          "空字符串",
+          "连续多个空格",
+          "包含制表符或换行符等非空格空白",
+          "非字符串输入",
+          "全部为空格"
+        ]
+      },
+      {
+        "name": "unique_in_order",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[int]"
+          }
+        ],
+        "returns": "list[int]，排序后的唯一元素列表；空列表返回空列表",
+        "logic": "函数使用 dict.fromkeys(values) 去除 values 中的重复元素并保持插入顺序（Python 3.7+），然后对字典的键进行 sorted 排序，返回排序后的列表。注意：文档字符串声称按首次出现顺序返回，但实现返回排序结果。",
+        "exceptions": [
+          "TypeError：当 values 中包含不可哈希元素（如列表、字典）时，dict.fromkeys 抛出 TypeError",
+          "TypeError：当 values 中包含不可比较的元素（如整数和字符串混合）时，sorted 抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含重复元素的列表",
+          "包含不可哈希元素的列表",
+          "包含不可比较元素的列表",
+          "包含负数和零的列表"
+        ]
+      }
+    ]
+  },
+  "DT_003/example.py": {
+    "functions": [
+      {
+        "name": "mean",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[float]"
+          }
+        ],
+        "returns": "float，返回 sum(values) // len(values) 的结果（算术平均数向下取整）；空列表返回 0.0",
+        "logic": "函数首先检查 values 是否为空，若为空则直接返回 0.0；否则计算 sum(values) 并使用整数除法 // 除以 len(values) 并返回结果。注意：实现使用整数除法，结果向下取整；且文档字符串声称空列表引发 ValueError 但实际代码返回 0.0。",
+        "exceptions": [
+          "TypeError：当 values 中包含非数值类型（如字符串）时，sum(values) 会抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含非数值元素的列表",
+          "包含负数和零的列表",
+          "单元素列表",
+          "浮点数列表（整数除法导致截断）"
+        ]
+      },
+      {
+        "name": "normalize_spaces",
+        "parameters": [
+          {
+            "name": "text",
+            "type": "str"
+          }
+        ],
+        "returns": "str，处理后的字符串；空字符串返回单个空格 ' '",
+        "logic": "函数首先检查 text 是否为空字符串，若是则返回单个空格；然后使用 isinstance 检查 text 是否为字符串，若不是则抛出 TypeError；否则使用 split(' ') 按单个空格分割字符串，过滤掉空字符串元素，再用单个空格连接剩余元素。注意：该实现仅合并连续空格，不处理制表符、换行符等其他空白字符；且文档字符串声称空字符串得到空串但实际返回空格。",
+        "exceptions": [
+          "TypeError：当 text 不是字符串类型时抛出"
+        ],
+        "boundaries": [
+          "空字符串",
+          "连续多个空格",
+          "包含制表符或换行符等非空格空白",
+          "非字符串输入",
+          "全部为空格"
+        ]
+      },
+      {
+        "name": "unique_in_order",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[int]"
+          }
+        ],
+        "returns": "list[int]，排序后的唯一元素列表；空列表返回空列表",
+        "logic": "函数使用 dict.fromkeys(values) 去除 values 中的重复元素并保持插入顺序（Python 3.7+），然后对字典的键进行 sorted 排序，返回排序后的列表。注意：文档字符串声称按首次出现顺序返回，但实现返回排序结果。",
+        "exceptions": [
+          "TypeError：当 values 中包含不可哈希元素（如列表、字典）时，dict.fromkeys 抛出 TypeError",
+          "TypeError：当 values 中包含不可比较的元素（如整数和字符串混合）时，sorted 抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含重复元素的列表",
+          "包含不可哈希元素的列表",
+          "包含不可比较元素的列表",
+          "包含负数和零的列表"
+        ]
+      }
+    ]
+  },
+  "DT_004/example.py": {
+    "functions": [
+      {
+        "name": "mean",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[float]"
+          }
+        ],
+        "returns": "float，返回 sum(values) // len(values) 的结果（算术平均数向下取整）；空列表返回 0.0",
+        "logic": "函数首先检查 values 是否为空，若为空则直接返回 0.0；否则计算 sum(values) 并使用整数除法 // 除以 len(values) 并返回结果。注意：实现使用整数除法，结果向下取整；且文档字符串声称空列表引发 ValueError 但实际代码返回 0.0。",
+        "exceptions": [
+          "TypeError：当 values 中包含非数值类型（如字符串）时，sum(values) 会抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含非数值元素的列表",
+          "包含负数和零的列表",
+          "单元素列表",
+          "浮点数列表（整数除法导致截断）"
+        ]
+      },
+      {
+        "name": "normalize_spaces",
+        "parameters": [
+          {
+            "name": "text",
+            "type": "str"
+          }
+        ],
+        "returns": "str，处理后的字符串；空字符串返回单个空格 ' '",
+        "logic": "函数首先检查 text 是否为空字符串，若是则返回单个空格；然后使用 isinstance 检查 text 是否为字符串，若不是则抛出 TypeError；否则使用 split(' ') 按单个空格分割字符串，过滤掉空字符串元素，再用单个空格连接剩余元素。注意：该实现仅合并连续空格，不处理制表符、换行符等其他空白字符；且文档字符串声称空字符串得到空串但实际返回空格。",
+        "exceptions": [
+          "TypeError：当 text 不是字符串类型时抛出"
+        ],
+        "boundaries": [
+          "空字符串",
+          "连续多个空格",
+          "包含制表符或换行符等非空格空白",
+          "非字符串输入",
+          "全部为空格"
+        ]
+      },
+      {
+        "name": "unique_in_order",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[int]"
+          }
+        ],
+        "returns": "list[int]，排序后的唯一元素列表；空列表返回空列表",
+        "logic": "函数使用 dict.fromkeys(values) 去除 values 中的重复元素并保持插入顺序（Python 3.7+），然后对字典的键进行 sorted 排序，返回排序后的列表。注意：文档字符串声称按首次出现顺序返回，但实现返回排序结果。",
+        "exceptions": [
+          "TypeError：当 values 中包含不可哈希元素（如列表、字典）时，dict.fromkeys 抛出 TypeError",
+          "TypeError：当 values 中包含不可比较的元素（如整数和字符串混合）时，sorted 抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含重复元素的列表",
+          "包含不可哈希元素的列表",
+          "包含不可比较元素的列表",
+          "包含负数和零的列表"
+        ]
+      }
+    ]
+  },
+  "DT_005/example.py": {
+    "functions": [
+      {
+        "name": "mean",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[float]"
+          }
+        ],
+        "returns": "float，返回 sum(values) // len(values) 的结果（算术平均数向下取整）；空列表返回 0.0",
+        "logic": "函数首先检查 values 是否为空，若为空则直接返回 0.0；否则计算 sum(values) 并使用整数除法 // 除以 len(values) 并返回结果。注意：实现使用整数除法，结果向下取整；且文档字符串声称空列表引发 ValueError 但实际代码返回 0.0。",
+        "exceptions": [
+          "TypeError：当 values 中包含非数值类型（如字符串）时，sum(values) 会抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含非数值元素的列表",
+          "包含负数和零的列表",
+          "单元素列表",
+          "浮点数列表（整数除法导致截断）"
+        ]
+      },
+      {
+        "name": "normalize_spaces",
+        "parameters": [
+          {
+            "name": "text",
+            "type": "str"
+          }
+        ],
+        "returns": "str，处理后的字符串；空字符串返回单个空格 ' '",
+        "logic": "函数首先检查 text 是否为空字符串，若是则返回单个空格；然后使用 isinstance 检查 text 是否为字符串，若不是则抛出 TypeError；否则使用 split(' ') 按单个空格分割字符串，过滤掉空字符串元素，再用单个空格连接剩余元素。注意：该实现仅合并连续空格，不处理制表符、换行符等其他空白字符；且文档字符串声称空字符串得到空串但实际返回空格。",
+        "exceptions": [
+          "TypeError：当 text 不是字符串类型时抛出"
+        ],
+        "boundaries": [
+          "空字符串",
+          "连续多个空格",
+          "包含制表符或换行符等非空格空白",
+          "非字符串输入",
+          "全部为空格"
+        ]
+      },
+      {
+        "name": "unique_in_order",
+        "parameters": [
+          {
+            "name": "values",
+            "type": "list[int]"
+          }
+        ],
+        "returns": "list[int]，排序后的唯一元素列表；空列表返回空列表",
+        "logic": "函数使用 dict.fromkeys(values) 去除 values 中的重复元素并保持插入顺序（Python 3.7+），然后对字典的键进行 sorted 排序，返回排序后的列表。注意：文档字符串声称按首次出现顺序返回，但实现返回排序结果。",
+        "exceptions": [
+          "TypeError：当 values 中包含不可哈希元素（如列表、字典）时，dict.fromkeys 抛出 TypeError",
+          "TypeError：当 values 中包含不可比较的元素（如整数和字符串混合）时，sorted 抛出 TypeError"
+        ],
+        "boundaries": [
+          "空列表",
+          "包含重复元素的列表",
+          "包含不可哈希元素的列表",
+          "包含不可比较元素的列表",
+          "包含负数和零的列表"
+        ]
+      }
+    ]
+  }
+}

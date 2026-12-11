@@ -1,0 +1,30 @@
+{
+  "status": "failed",
+  "exit_code": 1,
+  "total": 7,
+  "collected": 7,
+  "passed": 6,
+  "failed": 1,
+  "error": 0,
+  "skipped": 0,
+  "failed_tests": [
+    "generated/test_generated.py::test_m0_007_mean"
+  ],
+  "outcomes": {
+    "generated/test_generated.py::test_m0_001_mean": "passed",
+    "generated/test_generated.py::test_m0_002_mean": "passed",
+    "generated/test_generated.py::test_m0_003_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_004_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_005_unique_in_order": "passed",
+    "generated/test_generated.py::test_m0_006_unique_in_order": "passed",
+    "generated/test_generated.py::test_m0_007_mean": "failed"
+  },
+  "details": [
+    {
+      "test": "generated/test_generated.py::test_m0_007_mean",
+      "phase": "call",
+      "message": "def test_m0_007_mean():\n>       assert getattr(subject_0, 'mean')(*[[1.2, 2.3]], **{}) == 1.75\nE       AssertionError: assert 1.0 == 1.75\nE        +  where 1.0 = <function mean at 0x30a4c58>(*[[1.2, 2.3]], **{})\nE        +    where <function mean at 0x30a4c58> = getattr(subject_0, 'mean')\n\ngenerated/test_generated.py:34: AssertionError"
+    }
+  ],
+  "pytest_seconds": 1.0059532999999998
+}

@@ -1,0 +1,125 @@
+{
+  "status": "failed",
+  "exit_code": 1,
+  "total": 42,
+  "collected": 42,
+  "passed": 31,
+  "failed": 11,
+  "error": 0,
+  "skipped": 0,
+  "failed_tests": [
+    "generated/test_generated.py::test_m0_005_unique_in_order",
+    "generated/test_generated.py::test_m0_006_unique_in_order",
+    "generated/test_generated.py::test_m1_005_unique_in_order",
+    "generated/test_generated.py::test_m1_006_unique_in_order",
+    "generated/test_generated.py::test_m2_005_unique_in_order",
+    "generated/test_generated.py::test_m2_006_unique_in_order",
+    "generated/test_generated.py::test_m2_007_mean",
+    "generated/test_generated.py::test_m3_005_unique_in_order",
+    "generated/test_generated.py::test_m3_006_unique_in_order",
+    "generated/test_generated.py::test_m4_005_unique_in_order",
+    "generated/test_generated.py::test_m4_006_unique_in_order"
+  ],
+  "outcomes": {
+    "generated/test_generated.py::test_m0_001_mean": "passed",
+    "generated/test_generated.py::test_m0_002_mean": "passed",
+    "generated/test_generated.py::test_m0_003_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_004_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m0_005_unique_in_order": "failed",
+    "generated/test_generated.py::test_m0_006_unique_in_order": "failed",
+    "generated/test_generated.py::test_m0_007_mean": "passed",
+    "generated/test_generated.py::test_m1_001_mean": "passed",
+    "generated/test_generated.py::test_m1_002_mean": "passed",
+    "generated/test_generated.py::test_m1_003_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m1_004_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m1_005_unique_in_order": "failed",
+    "generated/test_generated.py::test_m1_006_unique_in_order": "failed",
+    "generated/test_generated.py::test_m1_007_mean": "passed",
+    "generated/test_generated.py::test_m2_001_mean": "passed",
+    "generated/test_generated.py::test_m2_002_mean": "passed",
+    "generated/test_generated.py::test_m2_003_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m2_004_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m2_005_unique_in_order": "failed",
+    "generated/test_generated.py::test_m2_006_unique_in_order": "failed",
+    "generated/test_generated.py::test_m2_007_mean": "failed",
+    "generated/test_generated.py::test_m3_001_mean": "passed",
+    "generated/test_generated.py::test_m3_002_mean": "passed",
+    "generated/test_generated.py::test_m3_003_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m3_004_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m3_005_unique_in_order": "failed",
+    "generated/test_generated.py::test_m3_006_unique_in_order": "failed",
+    "generated/test_generated.py::test_m3_007_mean": "passed",
+    "generated/test_generated.py::test_m4_001_mean": "passed",
+    "generated/test_generated.py::test_m4_002_mean": "passed",
+    "generated/test_generated.py::test_m4_003_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m4_004_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m4_005_unique_in_order": "failed",
+    "generated/test_generated.py::test_m4_006_unique_in_order": "failed",
+    "generated/test_generated.py::test_m4_007_mean": "passed",
+    "generated/test_generated.py::test_m5_001_mean": "passed",
+    "generated/test_generated.py::test_m5_002_mean": "passed",
+    "generated/test_generated.py::test_m5_003_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m5_004_normalize_spaces": "passed",
+    "generated/test_generated.py::test_m5_005_unique_in_order": "passed",
+    "generated/test_generated.py::test_m5_006_unique_in_order": "passed",
+    "generated/test_generated.py::test_m5_007_mean": "passed"
+  },
+  "details": [
+    {
+      "test": "generated/test_generated.py::test_m0_005_unique_in_order",
+      "phase": "call",
+      "message": "def test_m0_005_unique_in_order():\n>       assert getattr(subject_0, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:26: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m0_006_unique_in_order",
+      "phase": "call",
+      "message": "def test_m0_006_unique_in_order():\n>       assert getattr(subject_0, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:30: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m1_005_unique_in_order",
+      "phase": "call",
+      "message": "def test_m1_005_unique_in_order():\n>       assert getattr(subject_1, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:57: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m1_006_unique_in_order",
+      "phase": "call",
+      "message": "def test_m1_006_unique_in_order():\n>       assert getattr(subject_1, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:61: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m2_005_unique_in_order",
+      "phase": "call",
+      "message": "def test_m2_005_unique_in_order():\n>       assert getattr(subject_2, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:88: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m2_006_unique_in_order",
+      "phase": "call",
+      "message": "def test_m2_006_unique_in_order():\n>       assert getattr(subject_2, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:92: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m2_007_mean",
+      "phase": "call",
+      "message": "def test_m2_007_mean():\n>       assert getattr(subject_2, 'mean')(*[[1.2, 2.3]], **{}) == 1.75\nE       AssertionError: assert 1.0 == 1.75\nE        +  where 1.0 = <function mean at 0x315b008>(*[[1.2, 2.3]], **{})\nE        +    where <function mean at 0x315b008> = getattr(subject_2, 'mean')\n\ngenerated/test_generated.py:96: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m3_005_unique_in_order",
+      "phase": "call",
+      "message": "def test_m3_005_unique_in_order():\n>       assert getattr(subject_3, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:119: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m3_006_unique_in_order",
+      "phase": "call",
+      "message": "def test_m3_006_unique_in_order():\n>       assert getattr(subject_3, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:123: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m4_005_unique_in_order",
+      "phase": "call",
+      "message": "def test_m4_005_unique_in_order():\n>       assert getattr(subject_4, 'unique_in_order')(*[[3, 1, 2, 2, 1]], **{}) == [1, 2, 3]\nE       assert [3, 1, 2] == [1, 2, 3]\nE         \nE         At index 0 diff: 3 != 1\nE         Use -v to get more diff\n\ngenerated/test_generated.py:150: AssertionError"
+    },
+    {
+      "test": "generated/test_generated.py::test_m4_006_unique_in_order",
+      "phase": "call",
+      "message": "def test_m4_006_unique_in_order():\n>       assert getattr(subject_4, 'unique_in_order')(*[[5, 4, 6]], **{}) == [4, 5, 6]\nE       assert [5, 4, 6] == [4, 5, 6]\nE         \nE         At index 0 diff: 5 != 4\nE         Use -v to get more diff\n\ngenerated/test_generated.py:154: AssertionError"
+    }
+  ],
+  "pytest_seconds": 1.7394211
+}

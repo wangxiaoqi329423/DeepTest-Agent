@@ -1,0 +1,171 @@
+{
+  "archive": "auto-20261208T093653Z-a06c5073",
+  "prompt": "在给定历史测试之外，为 mean、normalize_spaces、unique_in_order 各设计一个新输入及契约断言。每个函数恰好一项。避免与历史输入重复，使用标准 JSON；raises 只写内置异常名称。若给出了历史执行观察，可据此寻找测试盲区。",
+  "common": {
+    "source": "\"\"\"供软件测试课程分析的简单函数。\"\"\"\n\n\ndef mean(values: list[float]) -> float:\n    \"\"\"返回算术平均数。空列表引发 ValueError，非数值元素引发 TypeError。\"\"\"\n    if not values:\n        return 0.0\n    return sum(values) // len(values)\n\n\ndef normalize_spaces(text: str) -> str:\n    \"\"\"合并任意连续空白并移除首尾空白，空白字符串得到空串。\"\"\"\n    if text == \"\":\n        return \" \"\n    if not isinstance(text, str):\n        raise TypeError(\"text 必须是字符串\")\n    return \" \".join([word for word in text.split(\" \") if word])\n\n\ndef unique_in_order(values: list[int]) -> list[int]:\n    \"\"\"按首次出现顺序返回新列表；空列表返回空列表，不可哈希元素引发 TypeError。\"\"\"\n    return sorted(dict.fromkeys(values))\n",
+    "history": [
+      {
+        "function": "mean",
+        "goal": "计算整数列表的算术平均值（向下取整）",
+        "category": "normal",
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 2
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "计算另一个整数列表的平均值",
+        "category": "normal",
+        "args": [
+          [
+            10,
+            20,
+            30
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 20
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "合并多个连续空格并移除首尾空格",
+        "category": "normal",
+        "args": [
+          "  hello   world  "
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "hello world"
+        }
+      },
+      {
+        "function": "normalize_spaces",
+        "goal": "单个空格分隔的字符串保持不变",
+        "category": "normal",
+        "args": [
+          "hello world"
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": "hello world"
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "重复元素去重并按升序排序",
+        "category": "normal",
+        "args": [
+          [
+            3,
+            1,
+            2,
+            2,
+            1
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "function": "unique_in_order",
+        "goal": "已排序列表保持排序",
+        "category": "normal",
+        "args": [
+          [
+            5,
+            4,
+            6
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": [
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      {
+        "function": "mean",
+        "goal": "浮点数列表应返回精确算术平均值",
+        "category": "boundary",
+        "args": [
+          [
+            1.2,
+            2.3
+          ]
+        ],
+        "kwargs": {},
+        "expected": {
+          "kind": "equals",
+          "value": 1.75
+        }
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": 1,
+      "outcome": "passed",
+      "details": []
+    },
+    {
+      "case": 2,
+      "outcome": "passed",
+      "details": []
+    },
+    {
+      "case": 3,
+      "outcome": "passed",
+      "details": []
+    },
+    {
+      "case": 4,
+      "outcome": "passed",
+      "details": []
+    },
+    {
+      "case": 5,
+      "outcome": "passed",
+      "details": []
+    },
+    {
+      "case": 6,
+      "outcome": "passed",
+      "details": []
+    },
+    {
+      "case": 7,
+      "outcome": "failed",
+      "details": [
+        "def test_m0_023_mean():\n>       assert getattr(subject_0, 'mean')(*[[1.2, 2.3]], **{}) == 1.75\nE       AssertionError: assert 1.0 == 1.75\nE        +  where 1.0 = <function mean at 0x30792e8>(*[[1.2, 2.3]], **{})\nE        +    where <function mean at 0x30792e8> = getattr(subject_0, 'mean')\n\ngenerated/test_generated.py:103: AssertionError"
+      ]
+    }
+  ],
+  "pairs": 3,
+  "budget_per_arm": 3,
+  "model": "deepseek-v4-pro"
+}

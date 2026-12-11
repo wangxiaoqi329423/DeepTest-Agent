@@ -1,0 +1,24 @@
+[
+  {
+    "index": 3,
+    "old": {
+      "kind": "equals",
+      "value": 0.0
+    },
+    "new": {
+      "kind": "raises",
+      "value": "ValueError"
+    }
+  },
+  {
+    "index": 10,
+    "old": {
+      "kind": "equals",
+      "value": " "
+    },
+    "new": {
+      "kind": "equals",
+      "value": ""
+    }
+  }
+]

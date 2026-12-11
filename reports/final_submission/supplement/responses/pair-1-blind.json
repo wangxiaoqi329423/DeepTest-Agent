@@ -1,0 +1,54 @@
+{
+  "arm": "blind",
+  "pair": 1,
+  "status": "ok",
+  "cases": [
+    {
+      "function": "mean",
+      "goal": "测试空列表引发 ValueError",
+      "category": "invalid",
+      "args": [
+        []
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "ValueError"
+      }
+    },
+    {
+      "function": "normalize_spaces",
+      "goal": "测试空字符串返回空串",
+      "category": "boundary",
+      "args": [
+        ""
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "equals",
+        "value": ""
+      }
+    },
+    {
+      "function": "unique_in_order",
+      "goal": "测试不可哈希元素引发 TypeError",
+      "category": "invalid",
+      "args": [
+        [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ],
+      "kwargs": {},
+      "expected": {
+        "kind": "raises",
+        "value": "TypeError"
+      }
+    }
+  ],
+  "seconds": 45.765
+}
