@@ -6,7 +6,7 @@
 
 [课程论文 PDF](reports/final_submission/DeepTest-Agent.pdf) · [传统方法基线实测](reports/final_submission/baseline/observed/score.json) · [单轮与多轮对照](reports/final_evaluation/comparison.csv) · [失败案例](reports/final_evaluation/cases.md)
 
-《软件测试》课程大作业。支持 DeepSeek 源码分析、Pytest 生成、WASI 隔离执行及多轮反馈。原有单轮测试和基础工具仍可单独使用。
+支持 DeepSeek 源码分析、Pytest 生成、WASI 隔离执行及多轮反馈。原有单轮测试和基础工具仍可单独使用。
 
 ## 第三阶段：自主测试与缺陷实验
 
