@@ -6,7 +6,27 @@
 
 支持 DeepSeek 源码分析、Pytest 生成、WASI 隔离执行及多轮反馈。原有单轮测试和基础工具仍可单独使用。
 
-## 一键演示：同样的 28 个输入能发现几个缺陷？
+## 怎样给 Agent 下达任务？
+
+DeepTest-Agent 采用命令行交互，每条命令启动一次独立任务。当前版本没有连续聊天窗口。本文所说的“多轮反馈”指 Agent 读取上一轮 Pytest 的执行结果，再决定下一轮补哪些测试；运行期间无需用户逐轮回复。
+
+在项目根目录打开 PowerShell。首次使用在线功能，请先完成[环境安装](#本地启动)和 [DeepSeek 配置](#配置和验证-deepseek)。下面两种在线任务都会使用自己的 API 额度。
+
+**让 Agent 现场测试项目。** 指定项目和轮数上限后，Agent 扫描源码、调用模型制定计划、生成并执行 Pytest，再根据结果追加用例。终端返回本次统计与报告目录；打开该目录下的 `report.md` 可阅读逐轮结果。
+
+```powershell
+.\.venv\Scripts\python.exe main.py auto-test --project workspace/demo_project --max-iterations 3
+```
+
+**用自然语言提一个分析问题。** 把问题写在引号内，指定要分析的源码。该命令返回一次分析结果；再次提问会开启新任务。需要实际执行测试时，使用上面的 `auto-test`。
+
+```powershell
+.\.venv\Scripts\python.exe main.py analyze "mean 在哪些边界输入上最容易算错？请说明理由。" --project workspace/demo_project --file example.py
+```
+
+## 一键离线演示：复验论文中的 28 个输入
+
+`demo.ps1` 使用已归档的测试计划，在本机重新执行 Pytest 并核对结果。要观察 DeepSeek 现场生成新用例，请使用上面的 `auto-test`。
 
 准备 64 位 Windows 和 Python 3.11 或以上版本，在 PowerShell 中进入仓库根目录，运行：
 
