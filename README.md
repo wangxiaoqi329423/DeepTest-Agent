@@ -2,11 +2,35 @@
 
 公开复现包：源码、依赖、传统基线、单轮与三轮测试结果、缺陷见证与离线核验材料。实验中的本机用户路径已匿名化，校验清单对应本公开快照。文中短提交号指原始本地开发历史。
 
-在 Windows PowerShell 中运行 `.\demo.ps1` 可安装依赖并离线核验归档；首次安装依赖需要联网，核验无需 API Key。
-
 [课程论文 PDF](reports/final_submission/DeepTest-Agent.pdf) · [传统方法基线实测](reports/final_submission/baseline/observed/score.json) · [单轮与多轮对照](reports/final_evaluation/comparison.csv) · [失败案例](reports/final_evaluation/cases.md)
 
 支持 DeepSeek 源码分析、Pytest 生成、WASI 隔离执行及多轮反馈。原有单轮测试和基础工具仍可单独使用。
+
+## 一键演示：同样的 28 个输入能发现几个缺陷？
+
+准备 64 位 Windows 和 Python 3.11 或以上版本，在 PowerShell 中进入仓库根目录，运行：
+
+```powershell
+.\demo.ps1
+```
+
+脚本创建虚拟环境并安装[项目依赖](requirements.txt)，核验历史记录，然后在 WASI 中重新执行两版测试。首次安装需要联网，演示无需 DeepSeek API Key。可用 `.\demo.ps1 -Python 'C:\Python314\python.exe'` 指定已安装的 Python 解释器。
+
+演示任务是复核均值、空白归一化、保序去重三个函数的测试预期。脚本保留 28 个输入，运行组合缺陷版、正确版和五个单缺陷版，逐项比对归档中的检出编号与失败数量。预期可见下列结果，每次新生成的代码、日志和评分保存在 `reports/demo-*/`。
+
+```text
+original: 28 cases, 3/5 defects, 10 failures on reference
+reviewed: 28 cases, 5/5 defects, 8 failures on reference
+```
+
+## 实验与评分证据
+
+| 加分项 | 实现与实测结果 | 复查入口 |
+|---|---|---|
+| 复现便利与成果展示（1 分） | 一条命令从安装依赖到实际运行、结果比对和保存日志。 | [演示脚本](demo.ps1) · [提交版论文](reports/final_submission/DeepTest-Agent.pdf) |
+| 有针对性的对比或消融实验（4 分） | 传统方法基线之外，三对实验固定源码、七个起始用例、模型和预算。每组调用一次、新增三个用例，仅反馈组额外获得执行结果。两组各对检出数相同（3、3、4），前两对的缺陷编号不同。 | [对照协议](reports/final_submission/supplement/responses/protocol.json) · [逐组结果](reports/final_submission/supplement/compare/summary.json) |
+| 测试有效性验证（3 分） | 五个已知功能缺陷逐个计分。同一断言须在组合缺陷版失败、正确版通过、对应单缺陷版失败。历史三轮 Agent 检出 DT-002、DT-003、DT-005。 | [缺陷清单](experiments/demo_defects.json) · [评分器](experiments/evaluator.py) · [逐缺陷见证](reports/final_submission/supplement/repair/original/score.json) |
+| 失败分析与针对性改进（2 分） | 两条边界断言照抄了错误实现。契约复核改正空列表均值和空串归一化的预期，补检 DT-001、DT-004。这是对已知问题的定向修复验证。 | [复核实现](experiments/paired_study.py) · [两条断言的修改记录](reports/final_submission/supplement/repair/changes.json) · [前后对照](reports/final_submission/supplement/repair/summary.json) |
 
 ## 补充实验与复验
 
